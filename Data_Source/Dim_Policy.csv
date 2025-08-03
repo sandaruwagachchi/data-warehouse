@@ -1,0 +1,1001 @@
+Policy_SK,Policy_ID,Policy_Number,Policy_Name,Issue_Date,Start_Date,End_Date,Policy_Duration_Years,Policy_Status,Sum_Assured,Premium_Frequency,Renewal_Option
+1,670817,POL-96301369,Family Life Protector,8/3/2013,8/22/2013,5/13/2027,13,Renewed,34208723.23,Annually,Manual Renewal
+2,163367,POL-10816913,Kids Future Plan,8/4/2016,9/3/2016,9/3/2018,2,Expired,34518312.34,Monthly,Not Applicable
+3,67538,POL-53739454,Term Guard 10,5/27/2017,6/14/2017,6/9/2037,20,Active,10924413.65,Annually,Manual Renewal
+4,182099,POL-83766238,Pension Max,10/14/2010,11/13/2010,8/13/2026,15,Renewed,22496668.05,Annually,Manual Renewal
+5,721489,POL-28231583,Term Guard 10,6/6/2016,6/14/2016,6/13/2021,5,Expired,7644220.8,Half-Yearly,Not Applicable
+6,380262,POL-60840260,Kids Future Plan,8/2/2018,8/6/2018,5/12/2025,6,Lapsed,11277752.23,Half-Yearly,Auto-Renew
+7,287978,POL-55063595,Travel Global Cover,1/24/2019,2/23/2019,6/28/2024,5,,19306580.46,Annually,Manual Renewal
+8,689880,POL-85395505,Family Life Protector,2/17/2016,3/15/2016,3/15/2017,1,Expired,19046941.38,Annually,Not Applicable
+9,694905,POL-88170164,Health Shield Plus,9/25/2012,10/16/2012,10/16/2013,1,Expired,49754157.92,Half-Yearly,Manual Renewal
+10,201958,POL-79167224,SME Business Shield,8/31/2017,9/18/2017,11/13/2022,5,Expired,34235279.85,Half-Yearly,Not Applicable
+11,728775,POL-63349547,Family Life Protector,3/24/2020,4/8/2020,12/15/2029,9,Active,26287290.52,Half-Yearly,Auto-Renew
+12,491488,POL-76333839,Family Life Protector,4/5/2020,5/2/2020,4/26/2045,25,Renewed,31615670.23,Annually,Auto-Renew
+13,491488,POL-84113733,Travel Global Cover,2/7/2018,2/24/2018,2/22/2028,10,,46751390.7,Half-Yearly,Not Applicable
+14,133575,POL-54435393,Family Life Protector,1/26/2014,2/7/2014,2/6/2017,3,Cancelled,45926457.84,Annually,Manual Renewal
+15,820622,POL-55920352,SME Business Shield,5/5/2013,5/14/2013,7/24/2022,9,Expired,37029080.25,Monthly,Not Applicable
+16,292476,POL-92358264,Health Shield Plus,5/28/2015,6/4/2015,5/31/2030,15,Active,48206796.56,Quarterly,Auto-Renew
+17,825224,POL-94687933,SME Business Shield,4/3/2017,4/22/2017,2/19/2024,6,Lapsed,12143772.85,Annually,Not Applicable
+18,371280,POL-60778059,Motor Comprehensive Gold,4/30/2012,5/24/2012,12/12/2023,11,Cancelled,4741243.56,Monthly,Not Applicable
+19,388705,POL-84881461,Health Shield Plus,11/7/2017,11/22/2017,11/29/2029,12,Renewed,32705650.47,Quarterly,Not Applicable
+20,409232,POL-45306417,Family Life Protector,8/14/2011,8/27/2011,2/9/2025,13,Cancelled,16210648.24,Annually,Manual Renewal
+21,965107,POL-49293797,Travel Global Cover,3/25/2020,3/31/2020,12/3/2023,3,Cancelled,4358337.75,Half-Yearly,Not Applicable
+22,203886,POL-89234720,Kids Future Plan,1/27/2019,1/27/2019,9/9/2026,7,,27665301.76,Half-Yearly,Not Applicable
+23,724044,POL-29206193,Home Secure Standard,7/10/2016,8/7/2016,2/9/2027,10,Renewed,13043114.31,Quarterly,Not Applicable
+24,669457,POL-25328744,Home Secure Standard,1/7/2018,1/16/2018,1/15/2023,5,Expired,12822809.99,Quarterly,Manual Renewal
+25,28042,POL-39747508,Kids Future Plan,11/15/2010,12/4/2010,12/3/2013,3,Expired,16138793.06,Quarterly,Manual Renewal
+26,568443,POL-43539094,Home Secure Standard,12/16/2015,1/5/2016,7/31/2026,10,Active,24941623.26,Annually,Manual Renewal
+27,921996,POL-19670346,Health Shield Plus,2/17/2017,2/18/2017,3/22/2025,8,Expired,37853196.98,Monthly,Manual Renewal
+28,582000,POL-74326089,Home Secure Standard,4/26/2015,5/5/2015,3/27/2026,10,Active,25990275.45,Monthly,Auto-Renew
+29,335789,POL-57982587,Motor Comprehensive Gold,3/7/2015,3/30/2015,3/29/2017,2,Expired,32551926.67,Annually,Not Applicable
+30,68869,POL-59757928,Wealth Builder Endowment,7/18/2016,7/31/2016,1/20/2025,8,Lapsed,25546047.85,Quarterly,Manual Renewal
+31,679301,POL-18423240,Family Life Protector,11/7/2012,12/2/2012,1/16/2027,14,Renewed,24016542.65,Annually,Not Applicable
+32,413259,POL-43456903,Family Life Protector,9/20/2010,9/28/2010,9/20/2040,30,Renewed,7755042.66,Annually,Manual Renewal
+33,508977,POL-50867602,Home Secure Standard,3/15/2016,4/9/2016,2/22/2024,7,Expired,44818154.71,Quarterly,Auto-Renew
+34,419345,POL-38071609,Motor Comprehensive Gold,12/8/2013,12/9/2013,12/8/2018,5,Cancelled,17093170.78,Annually,Auto-Renew
+35,419345,POL-30744316,Motor Comprehensive Gold,7/27/2014,8/8/2014,2/3/2025,10,Lapsed,18944465.31,Annually,Not Applicable
+36,439112,POL-33605764,Motor Comprehensive Gold,8/7/2014,9/3/2014,9/2/2016,2,Cancelled,15048709.33,Monthly,Auto-Renew
+37,295223,POL-72704048,Family Life Protector,3/11/2011,3/28/2011,11/21/2027,16,,31465136.82,Half-Yearly,Not Applicable
+38,620113,POL-88533199,Kids Future Plan,4/17/2013,5/13/2013,4/23/2029,15,Active,45048900.04,Monthly,Auto-Renew
+39,996738,POL-59218073,SME Business Shield,10/1/2017,10/27/2017,10/25/2027,10,Active,3823806.05,Half-Yearly,Not Applicable
+40,780430,POL-19612653,SME Business Shield,11/20/2016,11/30/2016,11/29/2021,5,Cancelled,49593725.34,Half-Yearly,Auto-Renew
+41,791844,POL-76089783,Health Shield Plus,1/24/2019,2/7/2019,5/27/2024,5,Cancelled,1213458.36,Half-Yearly,Auto-Renew
+42,151169,POL-23321748,Pension Max,11/3/2013,11/30/2013,11/30/2015,2,Lapsed,47718890.46,Annually,Manual Renewal
+43,267624,POL-91115660,Term Guard 10,8/31/2017,9/3/2017,9/3/2019,2,Expired,24916913.38,Annually,Manual Renewal
+44,394582,POL-97196364,Wealth Builder Endowment,7/25/2014,8/4/2014,4/24/2030,15,Active,13789375.38,Annually,Not Applicable
+45,322438,POL-88698995,Wealth Builder Endowment,4/21/2019,5/17/2019,5/16/2020,1,Expired,18628242.01,Half-Yearly,Auto-Renew
+46,130578,POL-76555083,Wealth Builder Endowment,1/1/2017,1/16/2017,1/10/2042,25,Renewed,24470882.87,Quarterly,Not Applicable
+47,144193,POL-66666643,Wealth Builder Endowment,1/29/2016,2/10/2016,2/4/2025,8,Lapsed,28719126.11,Half-Yearly,Manual Renewal
+48,662344,POL-89750553,Home Secure Standard,2/10/2017,2/18/2017,12/7/2027,10,Active,5916434.44,Monthly,Manual Renewal
+49,233918,POL-54932482,Home Secure Standard,12/22/2010,12/28/2010,4/17/2023,12,Lapsed,31631601.55,Quarterly,Manual Renewal
+50,553174,POL-92725384,Pension Max,12/9/2010,1/1/2011,12/31/2015,5,Expired,10955991.49,Quarterly,Manual Renewal
+51,576955,POL-87119820,Family Life Protector,3/18/2020,3/29/2020,1/6/2025,4,Cancelled,29991490.9,Half-Yearly,Auto-Renew
+52,332796,POL-18697290,Kids Future Plan,9/21/2013,9/29/2013,12/16/2023,10,Cancelled,41858056.31,Monthly,Not Applicable
+53,27215,POL-65232395,Health Shield Plus,7/16/2012,7/30/2012,11/16/2026,14,Renewed,11138461.03,Monthly,Not Applicable
+54,903971,POL-83397478,Term Guard 10,12/2/2014,12/14/2014,12/10/2029,15,Renewed,37102227.28,Quarterly,Auto-Renew
+55,186892,POL-78440312,Pension Max,7/23/2016,8/9/2016,1/5/2025,8,Cancelled,28628613.8,Quarterly,Auto-Renew
+56,564698,POL-93286343,Pension Max,8/4/2013,8/16/2013,8/16/2015,2,Cancelled,42929492.62,Monthly,Manual Renewal
+57,534056,POL-34590389,Family Life Protector,2/5/2020,2/28/2020,5/23/2030,10,Active,799825.25,Half-Yearly,Auto-Renew
+58,848410,POL-21413456,Pension Max,9/3/2011,9/13/2011,9/9/2026,15,Renewed,33506134.73,Quarterly,Not Applicable
+59,749905,POL-15689489,Kids Future Plan,2/21/2012,3/14/2012,3/7/2042,30,Active,24313217.25,Quarterly,Manual Renewal
+60,868644,POL-62315307,Home Secure Standard,1/8/2014,1/25/2014,1/25/2016,2,Cancelled,47354309.07,Monthly,Not Applicable
+61,837669,POL-95340870,Health Shield Plus,1/13/2018,1/23/2018,9/7/2025,7,Active,41179606.37,Monthly,Manual Renewal
+62,167711,POL-12360739,SME Business Shield,8/5/2015,8/20/2015,5/25/2025,9,Lapsed,38740108.42,Monthly,Not Applicable
+63,702829,POL-22774992,Home Secure Standard,7/15/2012,7/23/2012,5/20/2025,12,Expired,30028897.77,Monthly,Manual Renewal
+64,148052,POL-18108185,Home Secure Standard,8/30/2013,9/17/2013,9/15/2023,10,Cancelled,20998050.38,Annually,Auto-Renew
+65,911929,POL-87232450,Home Secure Standard,9/21/2019,10/6/2019,3/28/2024,4,Lapsed,3966472.76,Quarterly,Not Applicable
+66,936991,POL-80137932,Motor Comprehensive Gold,2/25/2014,3/8/2014,9/27/2023,9,Lapsed,24353090.12,Quarterly,Auto-Renew
+67,485941,POL-82665956,Health Shield Plus,5/31/2019,6/27/2019,6/19/2049,30,,8985239.7,Monthly,Auto-Renew
+68,545818,POL-49329114,Motor Comprehensive Gold,11/4/2016,12/1/2016,11/24/2046,30,Active,24652301.27,Monthly,Manual Renewal
+69,507451,POL-67095137,Health Shield Plus,3/30/2012,4/22/2012,7/17/2022,10,Lapsed,2444376.11,Half-Yearly,Manual Renewal
+70,731631,POL-93450435,Home Secure Standard,8/20/2018,8/21/2018,8/15/2043,25,Renewed,42432655.23,Annually,Auto-Renew
+71,899234,POL-15624832,Motor Comprehensive Gold,2/14/2018,3/12/2018,11/24/2023,5,Cancelled,41391570.67,Half-Yearly,Auto-Renew
+72,22081,POL-94368781,Health Shield Plus,1/14/2017,1/23/2017,1/16/2047,30,Renewed,19333162.25,Monthly,Not Applicable
+73,994474,POL-86340215,Kids Future Plan,1/24/2013,1/25/2013,1/18/2043,30,Active,42681864.38,Half-Yearly,Not Applicable
+74,662373,POL-20356492,Pension Max,6/22/2019,7/18/2019,7/17/2020,1,Cancelled,33366321.01,Quarterly,Manual Renewal
+75,232509,POL-84688878,SME Business Shield,6/22/2018,6/23/2018,6/22/2021,3,Lapsed,3355394.72,Annually,Manual Renewal
+76,468372,POL-41118738,Travel Global Cover,2/3/2013,2/6/2013,2/6/2014,1,Expired,37525410.6,Annually,Manual Renewal
+77,211548,POL-99282646,Kids Future Plan,11/26/2012,12/18/2012,12/12/2022,9,Expired,38946682.02,Half-Yearly,Not Applicable
+78,751970,POL-35985594,Wealth Builder Endowment,9/1/2017,10/1/2017,9/27/2032,15,Renewed,38986347.55,Annually,Auto-Renew
+79,668272,POL-80693210,Health Shield Plus,8/1/2013,8/4/2013,6/20/2026,12,Active,46796238.96,Monthly,Auto-Renew
+80,750366,POL-28587028,Kids Future Plan,2/13/2014,2/27/2014,2/21/2039,25,Renewed,44282037.04,Monthly,Auto-Renew
+81,395397,POL-52324779,Family Life Protector,4/6/2018,5/4/2018,5/3/2023,5,Lapsed,46978018.98,Quarterly,Not Applicable
+82,470567,POL-13462629,Travel Global Cover,9/9/2019,9/10/2019,9/9/2022,3,Lapsed,7109760.7,Annually,Auto-Renew
+83,663287,POL-99967490,Term Guard 10,4/24/2017,5/10/2017,5/10/2018,1,Cancelled,20344759.82,Quarterly,Not Applicable
+84,930602,POL-12737597,Family Life Protector,7/20/2013,8/5/2013,9/9/2028,15,Renewed,1691158.42,Annually,Auto-Renew
+85,611643,POL-58637078,Motor Comprehensive Gold,10/31/2015,11/7/2015,11/6/2017,2,Cancelled,34341926.24,Annually,Manual Renewal
+86,353013,POL-86982857,Home Secure Standard,3/18/2019,4/4/2019,8/17/2022,3,Lapsed,26151103.34,Monthly,Not Applicable
+87,817559,POL-80372846,Health Shield Plus,2/27/2014,3/9/2014,3/8/2019,5,Lapsed,41480722.67,Quarterly,Manual Renewal
+88,82624,POL-61612083,Home Secure Standard,1/2/2013,1/27/2013,9/10/2023,10,Cancelled,15815264.08,Annually,Not Applicable
+89,292187,POL-55689391,Term Guard 10,12/24/2011,1/15/2012,8/27/2028,16,Active,13321244.08,Quarterly,Not Applicable
+90,51365,POL-15911437,Family Life Protector,4/19/2019,5/8/2019,12/3/2023,4,Expired,36747305.16,Annually,Not Applicable
+91,795184,POL-20766269,Pension Max,9/17/2018,9/30/2018,12/8/2027,9,,19901694.15,Monthly,Not Applicable
+92,813397,POL-57719237,Motor Comprehensive Gold,1/18/2014,2/13/2014,2/11/2024,10,Cancelled,37720442.95,Quarterly,Manual Renewal
+93,431514,POL-76393687,SME Business Shield,5/15/2015,6/5/2015,2/1/2024,8,Expired,33256703.39,Quarterly,Manual Renewal
+94,99005,POL-60677858,Kids Future Plan,8/21/2010,9/19/2010,9/18/2015,5,Expired,6753698.04,Quarterly,Auto-Renew
+95,355542,POL-43366213,Pension Max,3/17/2020,4/16/2020,4/5/2028,7,Renewed,23994009.05,Annually,Not Applicable
+96,122087,POL-71256231,Pension Max,3/8/2014,3/23/2014,12/5/2023,9,Cancelled,24596806.13,Monthly,Not Applicable
+97,907394,POL-49988629,Term Guard 10,11/25/2014,12/22/2014,12/19/2024,10,Cancelled,30426780.1,Annually,Not Applicable
+98,527328,POL-69076294,Home Secure Standard,9/17/2016,10/5/2016,7/5/2022,5,Lapsed,26969816.72,Quarterly,Auto-Renew
+99,314171,POL-34835762,Wealth Builder Endowment,12/5/2010,12/12/2010,12/11/2012,2,Lapsed,7502637.07,Monthly,Manual Renewal
+100,135546,POL-46761045,Travel Global Cover,9/5/2013,9/18/2013,3/4/2030,16,Renewed,49342272.52,Monthly,Not Applicable
+101,727694,POL-27952534,Family Life Protector,11/9/2017,11/20/2017,7/19/2023,5,Cancelled,3481736.05,Half-Yearly,Manual Renewal
+102,795687,POL-62046415,Wealth Builder Endowment,5/13/2020,6/2/2020,5/28/2040,20,Renewed,36157254.78,Half-Yearly,Not Applicable
+103,371188,POL-21657075,Pension Max,9/19/2016,9/22/2016,9/22/2019,3,Cancelled,22534454.2,Monthly,Not Applicable
+104,720422,POL-49643159,SME Business Shield,3/27/2013,3/30/2013,11/11/2022,9,Expired,16929878.16,Half-Yearly,Not Applicable
+105,659936,POL-64865621,Home Secure Standard,3/27/2016,4/8/2016,4/1/2046,30,Renewed,10420023.08,Annually,Manual Renewal
+106,917762,POL-70695626,Health Shield Plus,2/12/2012,2/24/2012,3/27/2023,11,Cancelled,10240611.46,Annually,Auto-Renew
+107,472832,POL-67947510,Pension Max,5/29/2017,6/6/2017,8/27/2029,12,Renewed,10490985.52,Monthly,Not Applicable
+108,525194,POL-71951135,Kids Future Plan,8/16/2019,9/4/2019,9/3/2021,2,Lapsed,22084904.83,Monthly,Not Applicable
+109,388467,POL-87064627,Pension Max,2/22/2011,3/19/2011,5/17/2023,12,Expired,16537276.59,Half-Yearly,Not Applicable
+110,790227,POL-89503578,Health Shield Plus,8/13/2013,9/6/2013,8/23/2022,8,Lapsed,48349549.82,Quarterly,Not Applicable
+111,238099,POL-78171894,Home Secure Standard,2/12/2017,2/24/2017,2/24/2020,3,Cancelled,23602546.65,Monthly,Manual Renewal
+112,217154,POL-35883151,Travel Global Cover,7/28/2012,8/18/2012,8/17/2017,5,Lapsed,41341524.04,Annually,Manual Renewal
+113,881259,POL-83871432,Term Guard 10,3/6/2013,3/29/2013,3/27/2023,10,Lapsed,47418740.04,Half-Yearly,Manual Renewal
+114,16015,POL-92757359,Travel Global Cover,5/14/2016,5/22/2016,5/22/2018,2,Cancelled,36752268.87,Annually,Not Applicable
+115,147777,POL-50133449,Kids Future Plan,7/9/2012,7/24/2012,9/9/2024,12,Expired,35829195.99,Annually,Auto-Renew
+116,122534,POL-37295612,Term Guard 10,5/16/2019,5/23/2019,5/22/2022,3,Cancelled,14033665.23,Monthly,Auto-Renew
+117,102246,POL-30004713,Health Shield Plus,3/18/2020,3/26/2020,5/9/2024,4,Expired,27826425.2,Annually,Auto-Renew
+118,189818,POL-56466286,Motor Comprehensive Gold,1/13/2017,1/22/2017,1/22/2020,3,Lapsed,39558990.13,Monthly,Auto-Renew
+119,503953,POL-93434373,Travel Global Cover,6/17/2015,7/16/2015,7/13/2022,6,Lapsed,36152779.11,Annually,Auto-Renew
+120,932268,POL-57719987,Kids Future Plan,9/23/2018,10/1/2018,2/8/2025,6,Lapsed,24225002.92,Annually,Not Applicable
+121,22871,POL-82442622,Home Secure Standard,7/20/2017,8/13/2017,6/11/2028,10,Renewed,22012336.33,Monthly,Auto-Renew
+122,162201,POL-59607223,Family Life Protector,1/4/2020,1/15/2020,1/11/2035,15,Renewed,16840520.07,Monthly,Not Applicable
+123,727378,POL-16478707,Motor Comprehensive Gold,1/15/2019,2/4/2019,1/30/2039,20,Active,46371038.35,Monthly,Manual Renewal
+124,366145,POL-26151920,Pension Max,12/5/2015,12/10/2015,12/5/2035,20,Renewed,978913.95,Annually,Not Applicable
+125,558812,POL-57339729,Term Guard 10,5/15/2015,5/30/2015,12/13/2023,8,Cancelled,4713916.01,Annually,Auto-Renew
+126,371842,POL-62984543,Term Guard 10,10/27/2012,11/13/2012,11/4/2024,11,Expired,10076596.82,Half-Yearly,Auto-Renew
+127,641656,POL-82681985,Family Life Protector,9/19/2014,10/3/2014,6/20/2023,8,Lapsed,29625356.67,Annually,Manual Renewal
+128,151670,POL-82400344,Term Guard 10,12/21/2012,1/19/2013,1/18/2018,5,Lapsed,32851755.47,Half-Yearly,Auto-Renew
+129,40480,POL-41859452,Wealth Builder Endowment,11/13/2014,11/30/2014,10/16/2022,7,Lapsed,41671114.85,Quarterly,Not Applicable
+130,642529,POL-24766669,Term Guard 10,9/1/2013,9/24/2013,9/22/2023,10,Expired,42721553.91,Monthly,Not Applicable
+131,937729,POL-54015851,Wealth Builder Endowment,8/17/2012,9/15/2012,9/8/2042,30,Active,19982413.67,Annually,Auto-Renew
+132,760052,POL-28855284,Health Shield Plus,9/19/2014,10/18/2014,10/17/2016,2,Lapsed,35913283.77,Half-Yearly,Auto-Renew
+133,880855,POL-35458118,Pension Max,7/12/2010,8/5/2010,5/3/2023,12,Lapsed,44432665.73,Quarterly,Auto-Renew
+134,361907,POL-39870036,Wealth Builder Endowment,9/12/2014,10/2/2014,9/27/2034,20,Active,24994903.46,Annually,Auto-Renew
+135,569628,POL-44875698,Wealth Builder Endowment,2/19/2020,2/23/2020,3/15/2025,5,Cancelled,17412980.05,Annually,Auto-Renew
+136,768195,POL-92515168,Motor Comprehensive Gold,8/2/2016,8/26/2016,8/25/2021,5,Lapsed,22925052.67,Annually,Auto-Renew
+137,868508,POL-91675262,Family Life Protector,10/24/2019,11/3/2019,6/25/2024,4,Lapsed,5822495.96,Half-Yearly,Not Applicable
+138,779839,POL-15023650,Wealth Builder Endowment,4/5/2015,4/18/2015,12/27/2029,14,Renewed,5872487.78,Monthly,Manual Renewal
+139,790337,POL-91711217,Travel Global Cover,6/27/2013,7/23/2013,7/22/2018,5,Expired,21425369.81,Quarterly,Manual Renewal
+140,563324,POL-67070919,Family Life Protector,3/4/2016,3/16/2016,3/16/2018,2,Lapsed,14068218.28,Monthly,Not Applicable
+141,187185,POL-48180268,Kids Future Plan,2/9/2017,2/13/2017,10/31/2024,7,Cancelled,24825518.41,Quarterly,Not Applicable
+142,845336,POL-90541888,Health Shield Plus,5/25/2013,6/12/2013,4/12/2025,11,,34650479.86,Annually,Auto-Renew
+143,474100,POL-72945639,Pension Max,1/10/2020,1/19/2020,8/1/2022,2,Lapsed,1387447.86,Half-Yearly,Manual Renewal
+144,889131,POL-13427576,Wealth Builder Endowment,8/23/2017,9/11/2017,9/4/2047,30,Active,24812018.59,Annually,Manual Renewal
+145,122722,POL-74109136,Family Life Protector,1/21/2011,2/10/2011,4/26/2028,17,Active,28168859.6,Half-Yearly,Not Applicable
+146,938191,POL-60341776,Health Shield Plus,6/29/2012,7/23/2012,8/2/2023,11,Expired,8992734.36,Quarterly,Auto-Renew
+147,572228,POL-27562755,Term Guard 10,9/28/2014,10/19/2014,10/18/2016,2,Lapsed,15701022.27,Annually,Manual Renewal
+148,989087,POL-77428218,Term Guard 10,8/7/2013,8/16/2013,8/16/2015,2,Cancelled,44417759.83,Half-Yearly,Auto-Renew
+149,724028,POL-18694812,Family Life Protector,11/8/2019,12/2/2019,11/27/2039,20,Active,38743607.98,Quarterly,Auto-Renew
+150,841822,POL-88799983,Travel Global Cover,7/2/2019,7/4/2019,7/3/2022,3,Cancelled,30249640.05,Half-Yearly,Not Applicable
+151,884166,POL-99005115,Pension Max,11/8/2011,11/30/2011,4/12/2030,18,Active,7505172.22,Monthly,Not Applicable
+152,828148,POL-21798106,Pension Max,2/27/2015,2/28/2015,2/27/2020,5,Cancelled,11436106.74,Half-Yearly,Manual Renewal
+153,347742,POL-63252387,Pension Max,7/16/2012,8/8/2012,1/11/2023,10,Lapsed,27193163.5,Quarterly,Not Applicable
+154,40586,POL-67224285,Motor Comprehensive Gold,4/27/2015,5/20/2015,5/18/2020,5,Expired,20658340.03,Monthly,Not Applicable
+155,393421,POL-98558545,Home Secure Standard,9/22/2016,10/22/2016,8/27/2028,11,Active,7445306.54,Annually,Manual Renewal
+156,680050,POL-62349621,Term Guard 10,5/1/2017,5/22/2017,5/16/2042,25,Active,24994851.68,Quarterly,Auto-Renew
+157,38332,POL-25974058,Travel Global Cover,1/10/2019,1/17/2019,7/26/2023,4,Cancelled,2061799.06,Half-Yearly,Auto-Renew
+158,250577,POL-69351801,Family Life Protector,4/6/2017,5/3/2017,5/2/2022,5,Cancelled,13657405.22,Annually,Auto-Renew
+159,139926,POL-99494015,SME Business Shield,9/14/2011,10/1/2011,12/25/2022,11,Expired,14171286.65,Annually,Manual Renewal
+160,971119,POL-82635499,Pension Max,1/30/2013,2/27/2013,12/1/2025,12,Active,9386414.56,Annually,Not Applicable
+161,533733,POL-49866634,Wealth Builder Endowment,8/16/2013,9/6/2013,9/6/2015,2,Expired,2115851.54,Annually,Not Applicable
+162,423131,POL-54947213,Travel Global Cover,3/12/2016,3/14/2016,3/12/2026,10,Renewed,43540425.28,Annually,Auto-Renew
+163,822808,POL-20896595,Home Secure Standard,3/23/2011,4/2/2011,10/31/2025,14,Renewed,36219543.97,Annually,Auto-Renew
+164,753332,POL-54050204,SME Business Shield,2/22/2011,3/16/2011,2/19/2028,16,Active,21645169.22,Quarterly,Not Applicable
+165,52546,POL-59157274,Term Guard 10,3/5/2019,3/14/2019,3/11/2029,10,Renewed,26087556.34,Monthly,Manual Renewal
+166,84970,POL-53594458,Travel Global Cover,8/7/2012,8/9/2012,8/4/2032,20,Active,29205657.73,Monthly,Manual Renewal
+167,721902,POL-66279526,SME Business Shield,1/17/2011,1/20/2011,2/22/2028,17,Renewed,29423724.11,Annually,Manual Renewal
+168,651989,POL-39828702,SME Business Shield,6/21/2015,7/3/2015,6/29/2030,15,Active,22271902.3,Monthly,Manual Renewal
+169,58004,POL-27691690,Term Guard 10,8/26/2017,9/3/2017,11/3/2022,5,Cancelled,12563483.3,Annually,Auto-Renew
+170,585456,POL-14987196,Kids Future Plan,1/15/2020,1/15/2020,1/10/2040,20,Active,43714196.28,Monthly,Auto-Renew
+171,373215,POL-76435200,Home Secure Standard,7/26/2010,8/8/2010,8/2/2035,25,Renewed,34162794.83,Annually,Manual Renewal
+172,381859,POL-46273786,Travel Global Cover,9/27/2017,10/27/2017,10/26/2023,6,Expired,48175077.4,Monthly,Not Applicable
+173,976326,POL-24179384,Kids Future Plan,4/30/2011,5/9/2011,10/1/2022,11,Expired,10083783.47,Quarterly,Auto-Renew
+174,783528,POL-21190069,Travel Global Cover,12/14/2013,1/7/2014,1/5/2024,10,Expired,2148640.77,Half-Yearly,Auto-Renew
+175,225863,POL-21388544,Travel Global Cover,4/22/2014,5/7/2014,3/5/2030,15,Active,19503593.29,Quarterly,Not Applicable
+176,942838,POL-39471325,Kids Future Plan,12/22/2014,1/17/2015,1/17/2016,1,Cancelled,35267626.49,Quarterly,Not Applicable
+177,78587,POL-45082248,Health Shield Plus,11/17/2015,11/17/2015,8/20/2022,6,Lapsed,29943035.85,Quarterly,Manual Renewal
+178,322523,POL-83915308,Travel Global Cover,4/21/2017,5/17/2017,3/9/2030,12,Active,4179666.18,Half-Yearly,Not Applicable
+179,709638,POL-92483569,Home Secure Standard,2/21/2020,3/7/2020,12/13/2024,4,Lapsed,21423105.69,Annually,Auto-Renew
+180,880250,POL-77154393,Wealth Builder Endowment,9/11/2013,10/3/2013,9/26/2043,30,Active,35772549.41,Half-Yearly,Auto-Renew
+181,36306,POL-24055515,Family Life Protector,10/27/2015,11/4/2015,6/10/2026,10,Active,1858757.07,Quarterly,Manual Renewal
+182,456736,POL-84693661,Pension Max,12/5/2012,12/19/2012,8/18/2026,13,Active,32741522.58,Half-Yearly,Manual Renewal
+183,901359,POL-46124280,SME Business Shield,12/2/2017,12/8/2017,6/2/2026,8,Renewed,740858.38,Quarterly,Not Applicable
+184,499585,POL-53036319,SME Business Shield,5/29/2017,6/5/2017,8/19/2026,9,,30553234.59,Annually,Not Applicable
+185,577635,POL-46845975,Family Life Protector,4/16/2012,4/23/2012,4/23/2014,2,Cancelled,1551297.76,Half-Yearly,Manual Renewal
+186,469789,POL-25597396,Pension Max,5/24/2017,6/15/2017,11/3/2022,5,Lapsed,24199267.38,Annually,Auto-Renew
+187,959961,POL-97440994,Kids Future Plan,1/2/2018,1/15/2018,1/14/2023,5,Cancelled,25542394.16,Quarterly,Manual Renewal
+188,791067,POL-94991363,Travel Global Cover,7/4/2013,7/29/2013,7/24/2033,20,Renewed,18507859.04,Monthly,Auto-Renew
+189,283221,POL-24306868,Pension Max,1/30/2019,2/16/2019,1/25/2023,3,Cancelled,39244580.78,Annually,Manual Renewal
+190,33013,POL-28651761,Health Shield Plus,3/19/2017,3/24/2017,1/17/2024,6,Expired,31854568.28,Quarterly,Not Applicable
+191,148593,POL-27923948,Wealth Builder Endowment,12/18/2010,12/23/2010,12/22/2013,3,Lapsed,3685829.12,Half-Yearly,Manual Renewal
+192,940988,POL-57037479,Term Guard 10,5/31/2017,6/6/2017,6/5/2020,3,Cancelled,13839878.9,Quarterly,Not Applicable
+193,785940,POL-15490878,Motor Comprehensive Gold,7/20/2011,7/26/2011,7/27/2029,18,Active,21461862.88,Monthly,Not Applicable
+194,294060,POL-96250674,SME Business Shield,5/24/2018,6/15/2018,12/30/2027,9,Renewed,38728557.06,Annually,Manual Renewal
+195,779531,POL-25674387,Wealth Builder Endowment,8/6/2019,8/26/2019,8/25/2021,2,Lapsed,34077514.93,Quarterly,Manual Renewal
+196,532713,POL-16934901,Health Shield Plus,5/4/2018,5/8/2018,5/3/2038,20,Active,33421771.25,Annually,Auto-Renew
+197,556408,POL-26387363,Home Secure Standard,10/11/2010,10/24/2010,11/29/2024,14,Cancelled,29998903.35,Annually,Not Applicable
+198,758180,POL-47948949,Motor Comprehensive Gold,8/10/2016,8/21/2016,12/27/2023,7,Lapsed,47020195.88,Quarterly,Auto-Renew
+199,151432,POL-15664532,Term Guard 10,7/25/2013,8/11/2013,10/25/2026,13,Active,37609816.62,Monthly,Not Applicable
+200,146765,POL-32066447,Home Secure Standard,12/16/2010,12/22/2010,5/23/2024,13,Cancelled,1235255.63,Annually,Auto-Renew
+201,477694,POL-75366929,Health Shield Plus,10/26/2014,11/9/2014,1/28/2029,14,Renewed,1569173.27,Monthly,Not Applicable
+202,13728,POL-32489374,Health Shield Plus,7/20/2011,7/22/2011,9/6/2029,18,Active,46656589.41,Monthly,Manual Renewal
+203,953938,POL-35713243,Wealth Builder Endowment,6/6/2011,6/28/2011,6/20/2041,30,Active,38589310.48,Half-Yearly,Auto-Renew
+204,727612,POL-65220942,Kids Future Plan,1/17/2013,1/26/2013,1/26/2016,3,Expired,28439916.41,Quarterly,Auto-Renew
+205,512866,POL-67257191,Term Guard 10,1/19/2017,2/8/2017,8/15/2029,12,Active,41665045.99,Monthly,Not Applicable
+206,812877,POL-73125297,Home Secure Standard,1/16/2020,1/22/2020,8/27/2023,3,Lapsed,12177559.63,Annually,Auto-Renew
+207,260129,POL-69150254,Motor Comprehensive Gold,7/7/2012,7/19/2012,7/17/2022,10,Cancelled,46729130.61,Annually,Manual Renewal
+208,441392,POL-80461771,Motor Comprehensive Gold,12/11/2018,1/10/2019,11/3/2022,3,Cancelled,48137917.48,Annually,Auto-Renew
+209,826658,POL-16453005,Pension Max,1/26/2016,2/16/2016,2/14/2021,5,Cancelled,6524299.6,Quarterly,Not Applicable
+210,124569,POL-95769250,Term Guard 10,8/6/2010,9/2/2010,8/30/2020,10,Expired,41200586.71,Half-Yearly,Manual Renewal
+211,571564,POL-17315410,SME Business Shield,8/8/2010,8/15/2010,8/10/2030,20,Renewed,10781782.05,Half-Yearly,Not Applicable
+212,39114,POL-87864565,Family Life Protector,11/26/2010,12/23/2010,12/18/2030,20,Renewed,7635481.38,Quarterly,Manual Renewal
+213,284989,POL-76720860,Motor Comprehensive Gold,12/13/2014,1/4/2015,5/3/2026,11,Active,8138636.78,Annually,Auto-Renew
+214,385942,POL-52885809,SME Business Shield,2/1/2017,2/6/2017,2/6/2019,2,Cancelled,24233639.73,Quarterly,Manual Renewal
+215,565762,POL-14639591,Wealth Builder Endowment,11/28/2013,12/1/2013,12/1/2015,2,Cancelled,7307514.93,Half-Yearly,Not Applicable
+216,309997,POL-58500654,Wealth Builder Endowment,7/15/2013,7/23/2013,8/15/2024,11,Lapsed,31192274.03,Quarterly,Auto-Renew
+217,959376,POL-77655628,Family Life Protector,1/15/2018,2/13/2018,9/15/2024,6,Lapsed,42280755.61,Half-Yearly,Manual Renewal
+218,131162,POL-46275446,Kids Future Plan,7/18/2016,8/1/2016,8/1/2019,3,Expired,13691788.88,Quarterly,Not Applicable
+219,982766,POL-91196483,Pension Max,8/22/2011,9/15/2011,7/28/2023,11,Lapsed,48761417.17,Annually,Not Applicable
+220,384898,POL-89082924,Home Secure Standard,8/5/2014,8/28/2014,3/17/2024,9,,26381855.58,Quarterly,Manual Renewal
+221,591672,POL-70416976,Family Life Protector,3/13/2019,3/29/2019,2/18/2025,5,Lapsed,25671669.02,Quarterly,Not Applicable
+222,20229,POL-37741388,Term Guard 10,5/2/2018,5/23/2018,4/17/2029,10,Active,7942750.28,Monthly,Not Applicable
+223,680461,POL-74642796,Term Guard 10,1/27/2018,2/19/2018,2/19/2019,1,Cancelled,27370076.81,Monthly,Not Applicable
+224,24498,POL-31197793,Pension Max,8/24/2016,9/19/2016,9/19/2019,3,Expired,13338328.1,Monthly,Not Applicable
+225,599813,POL-48201062,Kids Future Plan,12/9/2019,1/6/2020,5/18/2023,3,Expired,11041114.91,Annually,Not Applicable
+226,994378,POL-21928818,Wealth Builder Endowment,4/21/2020,5/9/2020,5/18/2024,4,Lapsed,2653155.71,Quarterly,Manual Renewal
+227,878643,POL-95899276,Health Shield Plus,7/19/2019,8/6/2019,11/11/2026,7,Active,44678442.81,Monthly,Manual Renewal
+228,40012,POL-69360851,Kids Future Plan,9/7/2010,9/19/2010,9/16/2020,10,Expired,2285660.07,Annually,Not Applicable
+229,690616,POL-59783626,Family Life Protector,1/10/2020,1/17/2020,1/16/2022,2,Expired,45188402.66,Annually,Not Applicable
+230,10574,POL-32324449,Family Life Protector,4/1/2014,4/8/2014,3/9/2023,8,Expired,9123299.5,Quarterly,Manual Renewal
+231,443368,POL-45400445,Kids Future Plan,3/19/2017,4/11/2017,4/21/2023,6,Lapsed,42062076.65,Annually,Manual Renewal
+232,564977,POL-85810666,Health Shield Plus,8/15/2019,9/5/2019,8/29/2044,25,Renewed,12023223.79,Quarterly,Not Applicable
+233,308250,POL-51105486,Family Life Protector,12/31/2016,1/14/2017,1/14/2018,1,Cancelled,37497228.44,Annually,Auto-Renew
+234,775452,POL-45547659,Pension Max,6/28/2011,7/1/2011,11/9/2024,13,Cancelled,47014569.81,Quarterly,Manual Renewal
+235,82059,POL-84485167,Motor Comprehensive Gold,10/7/2018,10/11/2018,10/3/2048,30,Renewed,37136554.84,Half-Yearly,Auto-Renew
+236,231747,POL-63798926,SME Business Shield,1/31/2016,2/22/2016,12/30/2024,8,Cancelled,31812750.06,Monthly,Manual Renewal
+237,590879,POL-18077411,Term Guard 10,7/3/2020,8/1/2020,7/27/2040,20,Renewed,49218604.65,Annually,Not Applicable
+238,728111,POL-57723801,Home Secure Standard,3/4/2014,3/26/2014,3/21/2034,20,Renewed,40584126.3,Half-Yearly,Not Applicable
+239,505397,POL-34642786,SME Business Shield,10/2/2010,10/29/2010,10/26/2020,10,Expired,29207044.87,Half-Yearly,Not Applicable
+240,581234,POL-71909818,Term Guard 10,7/12/2015,7/31/2015,7/29/2020,5,Expired,29826425.44,Annually,Auto-Renew
+241,881447,POL-33144245,Pension Max,11/21/2011,11/28/2011,7/20/2028,16,Renewed,38934882.14,Annually,Not Applicable
+242,742253,POL-13293848,Kids Future Plan,5/15/2012,6/1/2012,6/1/2013,1,Lapsed,30206963.88,Monthly,Auto-Renew
+243,494923,POL-12555209,Pension Max,8/18/2010,8/22/2010,8/16/2035,25,Active,42858365.03,Half-Yearly,Auto-Renew
+244,262476,POL-41670946,Term Guard 10,4/8/2019,4/15/2019,9/7/2022,3,Lapsed,45528243.11,Monthly,Not Applicable
+245,614701,POL-81605772,Health Shield Plus,2/4/2016,3/1/2016,3/19/2025,9,Lapsed,48028972.14,Quarterly,Auto-Renew
+246,795483,POL-61126797,Pension Max,10/26/2019,11/3/2019,3/18/2027,7,Renewed,48033870.25,Monthly,Manual Renewal
+247,852047,POL-75568618,Wealth Builder Endowment,12/13/2018,12/15/2018,5/10/2023,4,Lapsed,44505916.32,Monthly,Not Applicable
+248,364568,POL-34993469,Home Secure Standard,8/19/2019,8/26/2019,3/27/2024,4,Lapsed,44601314.97,Half-Yearly,Not Applicable
+249,74187,POL-43489803,Pension Max,12/2/2018,12/10/2018,3/20/2028,9,Renewed,21072670.62,Annually,Manual Renewal
+250,439719,POL-85270352,Family Life Protector,11/4/2016,11/5/2016,11/5/2018,2,Cancelled,47280503.19,Quarterly,Not Applicable
+251,340120,POL-54916873,Term Guard 10,9/21/2019,10/7/2019,10/6/2021,2,Cancelled,26716731.75,Half-Yearly,Manual Renewal
+252,39083,POL-20010361,Wealth Builder Endowment,10/15/2013,11/5/2013,11/1/2028,15,Renewed,31389492.17,Monthly,Auto-Renew
+253,18460,POL-41458274,Term Guard 10,11/28/2010,12/3/2010,11/29/2025,15,Renewed,46796167.34,Half-Yearly,Not Applicable
+254,365018,POL-80796361,Family Life Protector,9/16/2019,10/11/2019,3/25/2026,6,Active,42557766.34,Quarterly,Not Applicable
+255,398701,POL-37749223,Wealth Builder Endowment,8/16/2012,9/6/2012,8/31/2037,25,Active,42150132.35,Half-Yearly,Manual Renewal
+256,449325,POL-77785590,Family Life Protector,6/15/2011,6/17/2011,12/9/2023,12,Lapsed,1421102.89,Annually,Auto-Renew
+257,857305,POL-58745114,Health Shield Plus,10/19/2014,10/20/2014,4/10/2023,8,Cancelled,14653793.18,Half-Yearly,Manual Renewal
+258,298022,POL-23499580,Wealth Builder Endowment,12/27/2010,12/28/2010,12/28/2011,1,Lapsed,23498136.14,Annually,Not Applicable
+259,950794,POL-32207220,Home Secure Standard,7/29/2013,8/21/2013,12/12/2023,10,Cancelled,24199427.53,Annually,Manual Renewal
+260,141644,POL-31643538,Pension Max,8/17/2019,9/3/2019,8/31/2029,10,Active,21847161.39,Half-Yearly,Auto-Renew
+261,919729,POL-52990613,Wealth Builder Endowment,2/20/2014,3/19/2014,3/16/2024,10,Cancelled,18004568.71,Half-Yearly,Auto-Renew
+262,110734,POL-19731763,Kids Future Plan,11/4/2015,11/6/2015,11/2/2030,15,Active,28303019.94,Half-Yearly,Auto-Renew
+263,885285,POL-99416050,Health Shield Plus,2/16/2017,3/1/2017,11/1/2022,5,Lapsed,32070969.81,Half-Yearly,Not Applicable
+264,106244,POL-15010479,Pension Max,8/25/2012,9/19/2012,9/19/2014,2,Cancelled,45103198.68,Half-Yearly,Not Applicable
+265,736085,POL-38734200,Home Secure Standard,11/19/2018,12/12/2018,12/11/2023,5,Expired,35309170,Monthly,Auto-Renew
+266,230248,POL-81444914,SME Business Shield,7/11/2012,7/13/2012,8/10/2023,11,Expired,9668052.22,Annually,Auto-Renew
+267,338803,POL-67237488,Family Life Protector,5/29/2011,6/5/2011,11/26/2024,13,Lapsed,5659333.73,Annually,Not Applicable
+268,972996,POL-45439002,Pension Max,3/27/2017,4/9/2017,4/8/2020,3,Cancelled,28201292.74,Annually,Manual Renewal
+269,50079,POL-41099113,Health Shield Plus,5/25/2012,5/25/2012,5/22/2027,15,Active,4496176.99,Annually,Auto-Renew
+270,503928,POL-70201536,Term Guard 10,6/24/2016,7/13/2016,6/1/2025,8,Cancelled,43883516.63,Quarterly,Not Applicable
+271,587865,POL-23807300,Wealth Builder Endowment,4/4/2020,4/15/2020,4/14/2025,5,Lapsed,29205809.99,Monthly,Manual Renewal
+272,873212,POL-22882932,Home Secure Standard,4/9/2017,5/2/2017,4/28/2032,15,Active,21331069.17,Annually,Auto-Renew
+273,853439,POL-32921286,Wealth Builder Endowment,1/3/2014,1/29/2014,1/28/2017,3,Lapsed,11341161.22,Annually,Manual Renewal
+274,623140,POL-20794137,Kids Future Plan,2/12/2013,3/7/2013,3/6/2016,3,Cancelled,25379705.16,Annually,Auto-Renew
+275,427488,POL-47560933,Wealth Builder Endowment,6/14/2015,7/1/2015,6/30/2017,2,Lapsed,47978305.2,Quarterly,Not Applicable
+276,517792,POL-64433208,Family Life Protector,10/13/2017,10/14/2017,11/4/2023,6,Lapsed,46910085.82,Half-Yearly,Manual Renewal
+277,493795,POL-37015831,Motor Comprehensive Gold,12/1/2014,12/6/2014,1/3/2023,8,Cancelled,36673478.63,Annually,Not Applicable
+278,718655,POL-41966046,Wealth Builder Endowment,2/3/2017,2/26/2017,2/20/2042,25,Active,26915658.11,Annually,Manual Renewal
+279,779489,POL-16520132,Family Life Protector,10/9/2013,10/19/2013,10/12/2043,30,Active,18919268.37,Annually,Auto-Renew
+280,886224,POL-47661293,Pension Max,4/14/2018,4/19/2018,4/13/2043,25,Renewed,32448169.65,Monthly,Auto-Renew
+281,671377,POL-28582868,Term Guard 10,11/24/2019,12/5/2019,11/27/2049,30,Renewed,8135746.24,Annually,Auto-Renew
+282,780903,POL-16810598,Term Guard 10,5/18/2012,6/4/2012,6/4/2013,1,Expired,20564276.63,Half-Yearly,Manual Renewal
+283,467144,POL-53201868,Motor Comprehensive Gold,10/9/2018,10/14/2018,9/14/2022,3,Cancelled,21852133.79,Quarterly,Not Applicable
+284,857353,POL-99006950,Pension Max,2/17/2012,2/18/2012,2/16/2017,5,Lapsed,17477653.29,Monthly,Auto-Renew
+285,278916,POL-63040114,Wealth Builder Endowment,9/23/2014,10/4/2014,5/14/2030,15,Active,49730809.18,Quarterly,Not Applicable
+286,660840,POL-91670105,Health Shield Plus,12/9/2016,12/21/2016,12/18/2031,15,Active,41301070.27,Annually,Manual Renewal
+287,345558,POL-25343783,Family Life Protector,11/15/2012,12/11/2012,12/5/2037,25,Active,3788007.33,Monthly,Manual Renewal
+288,972986,POL-37083011,Health Shield Plus,6/7/2016,7/5/2016,7/5/2018,2,Expired,35415719.04,Half-Yearly,Not Applicable
+289,83881,POL-64634057,Wealth Builder Endowment,10/20/2019,11/19/2019,11/11/2049,30,Renewed,27857225.89,Quarterly,Manual Renewal
+290,46450,POL-22822333,Pension Max,2/19/2020,3/10/2020,3/10/2022,2,Expired,5290295.93,Half-Yearly,Auto-Renew
+291,112663,POL-48068643,Family Life Protector,11/11/2019,11/25/2019,9/10/2024,4,Cancelled,39920577.59,Monthly,Not Applicable
+292,434090,POL-24697066,Family Life Protector,10/1/2013,10/27/2013,10/27/2015,2,Expired,7104641.64,Annually,Auto-Renew
+293,27655,POL-62937578,Home Secure Standard,8/23/2010,8/30/2010,8/25/2030,20,Renewed,43862121.67,Half-Yearly,Manual Renewal
+294,751335,POL-89506799,Wealth Builder Endowment,1/18/2020,1/29/2020,9/20/2024,4,Lapsed,44376248.61,Annually,Not Applicable
+295,270632,POL-22623352,Pension Max,2/26/2015,3/9/2015,3/8/2018,3,Expired,36287260.68,Half-Yearly,Manual Renewal
+296,51948,POL-66361591,SME Business Shield,7/20/2015,8/16/2015,11/15/2023,8,Expired,26620776.36,Annually,Not Applicable
+297,27095,POL-38779722,Pension Max,3/19/2011,4/14/2011,9/25/2025,14,Renewed,666868.04,Monthly,Manual Renewal
+298,824212,POL-82791333,Term Guard 10,6/18/2014,6/20/2014,10/10/2025,11,,3477669.62,Half-Yearly,Not Applicable
+299,853716,POL-72611527,Health Shield Plus,7/27/2010,8/8/2010,8/2/2035,25,Active,39986170.62,Quarterly,Manual Renewal
+300,982459,POL-85070474,Motor Comprehensive Gold,4/14/2015,4/28/2015,4/25/2024,9,Expired,25846996.63,Quarterly,Not Applicable
+301,14468,POL-30668880,Wealth Builder Endowment,1/22/2020,2/5/2020,2/4/2021,1,Expired,35178193.78,Half-Yearly,Not Applicable
+302,658908,POL-32406490,Kids Future Plan,12/18/2013,1/3/2014,12/28/2022,8,Cancelled,42182297.82,Annually,Manual Renewal
+303,598853,POL-88636086,SME Business Shield,1/9/2012,2/7/2012,2/6/2015,3,Lapsed,13078615.44,Annually,Manual Renewal
+304,468747,POL-98359769,Motor Comprehensive Gold,12/17/2018,1/16/2019,3/2/2027,8,Renewed,30028625.42,Half-Yearly,Manual Renewal
+305,790392,POL-84605817,Travel Global Cover,5/12/2019,5/30/2019,5/29/2022,3,Lapsed,11496698.11,Quarterly,Manual Renewal
+306,169571,POL-52947235,SME Business Shield,2/19/2018,3/14/2018,2/5/2024,5,Cancelled,13589102.51,Monthly,Manual Renewal
+307,753896,POL-31283159,Travel Global Cover,2/3/2020,2/18/2020,2/24/2029,9,Active,10213301.65,Monthly,Manual Renewal
+308,565409,POL-12902635,Travel Global Cover,11/1/2010,12/1/2010,7/31/2024,13,Expired,17161737.72,Half-Yearly,Manual Renewal
+309,196973,POL-98576702,SME Business Shield,9/20/2012,9/24/2012,9/17/2042,30,Renewed,21014482.88,Quarterly,Auto-Renew
+310,555342,POL-16953991,Health Shield Plus,11/13/2012,11/20/2012,11/14/2037,25,Renewed,47514485.17,Half-Yearly,Manual Renewal
+311,349064,POL-87435139,Wealth Builder Endowment,10/25/2017,11/8/2017,11/7/2020,3,Cancelled,29747677.51,Quarterly,Not Applicable
+312,30834,POL-42716228,Family Life Protector,3/10/2014,3/29/2014,3/26/2024,10,Lapsed,15847090.69,Monthly,Not Applicable
+313,139448,POL-40353763,Wealth Builder Endowment,5/3/2019,5/10/2019,5/9/2022,3,Cancelled,41136119.78,Half-Yearly,Not Applicable
+314,550874,POL-61975244,Kids Future Plan,11/15/2011,11/25/2011,2/27/2023,11,Expired,32635922.95,Annually,Not Applicable
+315,21118,POL-53960324,Term Guard 10,4/7/2013,4/18/2013,4/12/2038,25,Renewed,42790421.6,Monthly,Not Applicable
+316,239112,POL-80246758,Family Life Protector,12/3/2016,12/28/2016,12/23/2036,20,Active,22460681.27,Monthly,Not Applicable
+317,709418,POL-34051821,Wealth Builder Endowment,2/24/2018,2/26/2018,2/7/2025,6,Lapsed,7171009.09,Annually,Not Applicable
+318,943587,POL-33382419,Health Shield Plus,8/13/2016,8/26/2016,5/17/2023,6,Cancelled,34145109.52,Monthly,Auto-Renew
+319,458448,POL-17004510,Family Life Protector,8/30/2018,9/7/2018,9/29/2022,4,Expired,20988410.54,Annually,Not Applicable
+320,470874,POL-24484330,Pension Max,10/12/2011,10/27/2011,10/20/2036,25,Renewed,45186122.39,Quarterly,Manual Renewal
+321,888063,POL-89162832,Term Guard 10,2/25/2018,3/8/2018,12/7/2028,10,Active,5442529.96,Half-Yearly,Not Applicable
+322,812780,POL-62704262,Health Shield Plus,3/6/2019,3/22/2019,3/21/2020,1,Expired,35685718.24,Monthly,Auto-Renew
+323,555217,POL-23552264,SME Business Shield,3/20/2020,3/24/2020,3/22/2030,10,Renewed,26828474.26,Monthly,Auto-Renew
+324,497890,POL-71782823,Health Shield Plus,5/30/2016,6/21/2016,5/4/2023,6,Cancelled,45196097.85,Monthly,Manual Renewal
+325,308123,POL-93729675,Kids Future Plan,10/23/2014,11/17/2014,11/17/2015,1,Cancelled,8898932.45,Half-Yearly,Not Applicable
+326,495517,POL-84208375,Family Life Protector,10/22/2012,11/1/2012,11/1/2013,1,Expired,35829829.94,Quarterly,Not Applicable
+327,130794,POL-18826668,Wealth Builder Endowment,1/25/2019,2/11/2019,10/17/2023,4,Cancelled,49120339.21,Annually,Not Applicable
+328,832651,POL-87197708,Wealth Builder Endowment,4/27/2015,5/3/2015,5/2/2018,3,Expired,25635416.33,Monthly,Manual Renewal
+329,698946,POL-67065418,Family Life Protector,6/11/2018,7/3/2018,7/3/2019,1,Cancelled,41114471.82,Half-Yearly,Not Applicable
+330,930599,POL-50948779,Wealth Builder Endowment,1/30/2018,2/14/2018,2/7/2048,30,Renewed,3647963.58,Annually,Manual Renewal
+331,948952,POL-32089834,Pension Max,7/27/2010,8/22/2010,8/22/2011,1,Expired,1807938.31,Half-Yearly,Not Applicable
+332,622407,POL-51236019,Family Life Protector,8/15/2016,8/19/2016,8/18/2021,5,Expired,15377461.04,Quarterly,Manual Renewal
+333,451809,POL-25761472,Health Shield Plus,10/31/2015,11/3/2015,11/2/2018,3,Expired,26888273.09,Half-Yearly,Not Applicable
+334,370251,POL-47901990,Term Guard 10,12/22/2017,12/24/2017,10/14/2022,4,,45981640.28,Half-Yearly,Not Applicable
+335,258630,POL-86735633,Motor Comprehensive Gold,10/30/2011,11/14/2011,11/22/2024,13,Expired,14268337.17,Quarterly,Manual Renewal
+336,886481,POL-74700070,Term Guard 10,1/19/2013,2/3/2013,10/13/2027,14,Active,4276524.69,Quarterly,Auto-Renew
+337,628337,POL-55047080,Kids Future Plan,11/13/2013,11/30/2013,11/29/2016,3,Lapsed,24377887.81,Quarterly,Manual Renewal
+338,29695,POL-13398628,Kids Future Plan,8/12/2010,8/13/2010,6/22/2024,13,Cancelled,26114596.75,Half-Yearly,Not Applicable
+339,470362,POL-56104307,Wealth Builder Endowment,7/9/2018,7/22/2018,6/25/2023,4,Lapsed,38404265.75,Half-Yearly,Auto-Renew
+340,844342,POL-43901077,SME Business Shield,9/30/2014,10/23/2014,10/17/2039,25,Renewed,31128972.28,Monthly,Not Applicable
+341,881966,POL-26249398,Travel Global Cover,10/2/2014,10/6/2014,3/20/2030,15,Active,2308801.03,Half-Yearly,Manual Renewal
+342,240086,POL-19162175,Wealth Builder Endowment,3/8/2018,3/29/2018,10/20/2024,6,Cancelled,6496672.31,Annually,Auto-Renew
+343,826777,POL-82338977,Pension Max,9/20/2019,10/3/2019,11/12/2022,3,Lapsed,37222212.57,Quarterly,Not Applicable
+344,952892,POL-36612699,SME Business Shield,2/25/2019,3/14/2019,8/17/2024,5,Cancelled,24845282.95,Monthly,Not Applicable
+345,873133,POL-50717157,Home Secure Standard,6/24/2019,7/2/2019,7/1/2022,3,Expired,24636161.97,Quarterly,Not Applicable
+346,831234,POL-62695536,Family Life Protector,2/4/2013,2/28/2013,2/28/2015,2,Cancelled,31781050.54,Annually,Not Applicable
+347,388642,POL-91990485,Travel Global Cover,7/24/2012,8/1/2012,12/25/2022,10,Expired,35886881.38,Half-Yearly,Not Applicable
+348,35658,POL-41036000,Family Life Protector,1/4/2011,1/17/2011,12/20/2029,18,Renewed,34482775.19,Half-Yearly,Not Applicable
+349,137699,POL-70526665,Family Life Protector,3/18/2019,4/9/2019,4/8/2020,1,Expired,24112271.45,Half-Yearly,Not Applicable
+350,370439,POL-22426031,Travel Global Cover,1/22/2013,2/15/2013,12/5/2028,15,Renewed,12306563.61,Half-Yearly,Manual Renewal
+351,524541,POL-37324104,Family Life Protector,10/16/2019,11/8/2019,11/6/2024,5,Expired,1609883.11,Annually,Manual Renewal
+352,669102,POL-53180500,Kids Future Plan,11/4/2010,11/6/2010,5/19/2026,15,Renewed,32103528.43,Monthly,Auto-Renew
+353,384931,POL-46214548,Wealth Builder Endowment,10/31/2013,11/26/2013,5/19/2029,15,Active,49993296.43,Annually,Not Applicable
+354,34857,POL-49412786,SME Business Shield,11/6/2015,11/25/2015,11/21/2030,15,Renewed,19626628.29,Annually,Not Applicable
+355,297041,POL-48991995,SME Business Shield,6/5/2016,6/13/2016,5/29/2030,13,Active,22003331.38,Quarterly,Manual Renewal
+356,20944,POL-51409836,Health Shield Plus,5/16/2013,5/21/2013,5/21/2015,2,Cancelled,10752336.79,Half-Yearly,Manual Renewal
+357,442571,POL-78143040,Kids Future Plan,7/5/2015,7/13/2015,2/10/2028,12,Active,20793653.43,Half-Yearly,Not Applicable
+358,555073,POL-93519959,Kids Future Plan,11/13/2014,12/13/2014,4/16/2024,9,Lapsed,16439988.6,Monthly,Not Applicable
+359,685504,POL-44919010,Wealth Builder Endowment,6/20/2014,7/4/2014,3/21/2026,11,Active,11582379.52,Quarterly,Manual Renewal
+360,334530,POL-35177352,Kids Future Plan,5/5/2015,5/7/2015,3/27/2027,11,Renewed,10598296.93,Annually,Not Applicable
+361,970395,POL-33298987,Family Life Protector,7/18/2016,8/4/2016,8/3/2021,5,Cancelled,3633890.26,Quarterly,Manual Renewal
+362,951747,POL-67799149,Family Life Protector,7/6/2019,7/20/2019,10/20/2027,8,Active,22949619.76,Monthly,Not Applicable
+363,923072,POL-92139445,Motor Comprehensive Gold,1/7/2020,1/13/2020,1/12/2022,2,Cancelled,11326930.03,Quarterly,Manual Renewal
+364,338546,POL-19365723,Family Life Protector,10/10/2013,10/18/2013,11/16/2026,13,Renewed,35866881.68,Monthly,Auto-Renew
+365,696837,POL-87659755,Family Life Protector,9/18/2018,10/16/2018,6/5/2028,9,Renewed,48958096.45,Quarterly,Auto-Renew
+366,229241,POL-89070319,Travel Global Cover,3/2/2020,3/30/2020,11/21/2026,6,Renewed,26458991.82,Monthly,Manual Renewal
+367,366190,POL-40227444,Motor Comprehensive Gold,3/9/2015,4/1/2015,12/26/2024,9,Cancelled,6417326.29,Monthly,Manual Renewal
+368,325065,POL-95925087,SME Business Shield,2/24/2015,3/9/2015,3/1/2045,30,Renewed,37294192.52,Annually,Auto-Renew
+369,813679,POL-17245650,Health Shield Plus,12/4/2011,1/1/2012,12/27/2031,20,Renewed,32209627.37,Quarterly,Auto-Renew
+370,682138,POL-14739997,Kids Future Plan,2/2/2017,2/4/2017,2/2/2027,10,Active,40443530.02,Half-Yearly,Auto-Renew
+371,549561,POL-52180876,Motor Comprehensive Gold,11/29/2014,12/26/2014,4/28/2026,11,Active,17599045.87,Annually,Manual Renewal
+372,610074,POL-38589490,SME Business Shield,4/21/2014,4/25/2014,3/7/2025,10,Cancelled,32855541.63,Quarterly,Not Applicable
+373,769450,POL-22698639,Family Life Protector,5/18/2018,5/27/2018,5/27/2019,1,Lapsed,41875134.08,Annually,Not Applicable
+374,635877,POL-39912014,Wealth Builder Endowment,5/6/2016,5/27/2016,2/14/2027,10,Renewed,9804105.07,Monthly,Manual Renewal
+375,699554,POL-99769398,Term Guard 10,12/1/2014,12/2/2014,12/1/2016,2,Lapsed,10905072.34,Quarterly,Auto-Renew
+376,175004,POL-74442347,Kids Future Plan,10/12/2015,10/12/2015,10/10/2020,5,Lapsed,42957309.07,Quarterly,Manual Renewal
+377,67516,POL-34682811,Home Secure Standard,3/14/2015,3/16/2015,3/15/2016,1,Lapsed,38583498.06,Quarterly,Not Applicable
+378,956477,POL-80150713,Home Secure Standard,5/22/2014,6/1/2014,5/29/2024,10,Expired,48624004.35,Annually,Manual Renewal
+379,693494,POL-91842599,Term Guard 10,8/3/2017,8/6/2017,12/21/2027,10,Active,20146259.15,Half-Yearly,Manual Renewal
+380,45744,POL-83946738,Wealth Builder Endowment,6/4/2012,6/12/2012,6/11/2017,5,Expired,15125809.21,Half-Yearly,Manual Renewal
+381,519929,POL-96986164,Kids Future Plan,5/10/2013,5/29/2013,5/28/2018,5,Expired,34521011.21,Half-Yearly,Manual Renewal
+382,80655,POL-78071012,Pension Max,1/23/2020,2/19/2020,1/27/2024,3,Cancelled,977667.15,Quarterly,Auto-Renew
+383,944605,POL-74122535,Term Guard 10,7/12/2012,8/11/2012,8/4/2042,30,Active,10284162.86,Half-Yearly,Not Applicable
+384,38706,POL-45550028,Pension Max,6/22/2017,7/11/2017,7/20/2029,12,Renewed,21479452.19,Annually,Manual Renewal
+385,304254,POL-22924290,Health Shield Plus,11/27/2014,12/22/2014,10/12/2027,12,Active,31398120.19,Quarterly,Manual Renewal
+386,242788,POL-16229728,Term Guard 10,12/6/2010,12/12/2010,11/22/2022,11,Cancelled,25021905.44,Half-Yearly,Auto-Renew
+387,942161,POL-15045108,Pension Max,10/31/2019,11/3/2019,3/27/2029,9,Renewed,47281210.8,Half-Yearly,Not Applicable
+388,764896,POL-75224562,Term Guard 10,10/29/2016,11/22/2016,1/27/2023,6,Cancelled,13519420.58,Monthly,Manual Renewal
+389,386138,POL-67965720,Travel Global Cover,11/22/2012,12/10/2012,12/10/2013,1,Cancelled,22478301.63,Half-Yearly,Not Applicable
+390,67287,POL-65830133,Home Secure Standard,11/4/2013,11/28/2013,11/26/2023,10,Expired,23768220.12,Half-Yearly,Manual Renewal
+391,160090,POL-85625252,Kids Future Plan,10/21/2012,11/8/2012,11/9/2029,17,Renewed,30734390.01,Monthly,Auto-Renew
+392,72624,POL-31689598,Motor Comprehensive Gold,3/17/2012,4/10/2012,4/10/2014,2,Cancelled,40719076.15,Quarterly,Manual Renewal
+393,617097,POL-84749078,Term Guard 10,7/17/2016,8/13/2016,5/31/2024,7,Expired,33418771.92,Quarterly,Manual Renewal
+394,62566,POL-15704256,Motor Comprehensive Gold,4/28/2017,5/28/2017,12/6/2022,5,Lapsed,13719205.63,Quarterly,Not Applicable
+395,217853,POL-30984465,Kids Future Plan,11/17/2014,11/19/2014,11/19/2015,1,Expired,30907196.4,Annually,Not Applicable
+396,260500,POL-78639651,Family Life Protector,2/4/2017,2/21/2017,5/14/2023,6,Expired,19412229.91,Quarterly,Manual Renewal
+397,438516,POL-35420777,Kids Future Plan,4/4/2020,5/3/2020,9/7/2022,2,Lapsed,40479971.47,Quarterly,Manual Renewal
+398,137674,POL-31103386,Pension Max,2/9/2012,3/10/2012,3/9/2017,5,Expired,34984828.69,Quarterly,Auto-Renew
+399,55961,POL-58844403,Wealth Builder Endowment,10/4/2013,11/2/2013,10/26/2043,30,Active,47883533.12,Half-Yearly,Manual Renewal
+400,272901,POL-76110346,Pension Max,9/17/2011,10/1/2011,9/23/2041,30,Renewed,20031734.13,Half-Yearly,Auto-Renew
+401,19216,POL-17450139,Kids Future Plan,2/12/2018,2/14/2018,10/16/2024,6,Expired,12974583.56,Quarterly,Manual Renewal
+402,938651,POL-83073611,Kids Future Plan,8/4/2016,8/18/2016,7/12/2028,11,Renewed,26827624.12,Annually,Not Applicable
+403,923269,POL-22353139,Motor Comprehensive Gold,11/1/2015,11/29/2015,11/28/2018,3,Lapsed,30714848.79,Half-Yearly,Not Applicable
+404,587286,POL-34276668,Family Life Protector,9/16/2015,10/1/2015,9/23/2024,8,Cancelled,21745233.4,Half-Yearly,Not Applicable
+405,679601,POL-14237119,Health Shield Plus,2/25/2012,3/11/2012,1/19/2026,13,Active,21863922.07,Quarterly,Auto-Renew
+406,471227,POL-10963437,Term Guard 10,2/4/2015,2/27/2015,3/9/2027,12,Active,10893458.57,Annually,Manual Renewal
+407,506678,POL-23295225,Motor Comprehensive Gold,7/5/2019,8/3/2019,10/15/2022,3,Cancelled,13396260.35,Quarterly,Manual Renewal
+408,694093,POL-40586863,Pension Max,4/7/2018,4/25/2018,4/24/2020,2,Lapsed,30752505.61,Annually,Auto-Renew
+409,370574,POL-26156810,Travel Global Cover,3/30/2016,4/12/2016,7/21/2028,12,Active,2684696.45,Quarterly,Manual Renewal
+410,574731,POL-52871791,Kids Future Plan,1/7/2011,1/27/2011,1/26/2013,2,Cancelled,17518569.1,Annually,Auto-Renew
+411,394343,POL-59150703,Term Guard 10,12/12/2016,1/5/2017,1/5/2018,1,Expired,9061296.71,Monthly,Not Applicable
+412,26225,POL-23297368,Home Secure Standard,9/5/2012,9/7/2012,9/7/2013,1,Expired,49673572.6,Monthly,Manual Renewal
+413,377698,POL-32707514,Wealth Builder Endowment,3/11/2019,4/2/2019,10/25/2024,5,Cancelled,42542688.81,Monthly,Manual Renewal
+414,998806,POL-74013667,Family Life Protector,10/17/2012,11/3/2012,10/28/2037,25,Renewed,41218615.87,Annually,Not Applicable
+415,374491,POL-69967512,Wealth Builder Endowment,2/21/2018,2/21/2018,11/16/2022,4,,2219288.38,Half-Yearly,Auto-Renew
+416,981314,POL-74678281,Travel Global Cover,6/27/2013,7/9/2013,7/8/2018,5,Lapsed,24079888.28,Annually,Auto-Renew
+417,858665,POL-79607810,SME Business Shield,3/1/2014,3/15/2014,9/6/2022,8,Cancelled,18276135.08,Quarterly,Manual Renewal
+418,373736,POL-27264818,Pension Max,3/10/2012,4/3/2012,4/2/2017,5,Lapsed,17419828.46,Monthly,Not Applicable
+419,347010,POL-95840574,Kids Future Plan,12/7/2014,1/2/2015,1/1/2017,2,Lapsed,8585147.95,Half-Yearly,Manual Renewal
+420,173116,POL-66916109,Health Shield Plus,12/23/2014,12/26/2014,12/18/2044,30,Renewed,17408848.39,Monthly,Auto-Renew
+421,149573,POL-98426798,Health Shield Plus,11/24/2010,11/29/2010,11/28/2015,5,Expired,5125029.96,Annually,Not Applicable
+422,318038,POL-25843663,Wealth Builder Endowment,6/14/2017,6/22/2017,2/17/2027,9,Active,10496383.59,Quarterly,Manual Renewal
+423,187032,POL-69049278,Pension Max,12/10/2016,1/9/2017,1/22/2023,6,Lapsed,9835562.91,Annually,Not Applicable
+424,98979,POL-97418831,Wealth Builder Endowment,9/3/2017,10/3/2017,10/20/2024,7,Expired,47837848.78,Quarterly,Manual Renewal
+425,902947,POL-20149011,Home Secure Standard,3/7/2018,3/30/2018,3/29/2021,3,Cancelled,33701490.7,Quarterly,Not Applicable
+426,928472,POL-15957905,Family Life Protector,8/21/2014,9/4/2014,8/23/2022,7,Lapsed,14426871.12,Monthly,Not Applicable
+427,150045,POL-65141934,SME Business Shield,12/27/2010,1/2/2011,12/30/2020,10,Expired,34971930.24,Annually,Auto-Renew
+428,513575,POL-59909871,Health Shield Plus,7/11/2018,7/19/2018,7/18/2021,3,Expired,11484617.78,Monthly,Manual Renewal
+429,686989,POL-57954240,Pension Max,8/27/2013,8/29/2013,8/27/2023,10,Lapsed,17845484.96,Half-Yearly,Auto-Renew
+430,330065,POL-87387495,Pension Max,8/7/2018,8/23/2018,8/15/2048,30,Active,1236218.31,Quarterly,Not Applicable
+431,108604,POL-63112091,SME Business Shield,9/13/2012,9/19/2012,8/7/2022,9,Cancelled,8591628.02,Quarterly,Not Applicable
+432,585427,POL-96355618,Motor Comprehensive Gold,10/30/2014,11/1/2014,5/12/2024,9,Expired,11900856.55,Quarterly,Manual Renewal
+433,475461,POL-41723740,Wealth Builder Endowment,8/20/2010,9/5/2010,8/31/2030,20,Active,23133397.02,Half-Yearly,Auto-Renew
+434,167521,POL-89388137,Family Life Protector,1/18/2016,2/17/2016,6/12/2024,8,Cancelled,23297384.88,Half-Yearly,Not Applicable
+435,121360,POL-18069132,Home Secure Standard,8/22/2015,9/7/2015,9/6/2018,3,Lapsed,49241840.44,Monthly,Manual Renewal
+436,421659,POL-42357167,Travel Global Cover,3/12/2020,3/22/2020,3/22/2021,1,Lapsed,11014141.33,Half-Yearly,Auto-Renew
+437,997546,POL-67805136,SME Business Shield,1/28/2015,2/5/2015,2/4/2018,3,Cancelled,25592002.81,Monthly,Auto-Renew
+438,241191,POL-64566644,Motor Comprehensive Gold,7/4/2014,7/27/2014,12/24/2028,14,Renewed,1490829.69,Quarterly,Auto-Renew
+439,384018,POL-90220304,Home Secure Standard,5/2/2016,5/13/2016,7/25/2022,6,Lapsed,5225188.82,Quarterly,Not Applicable
+440,754975,POL-16981611,Wealth Builder Endowment,9/1/2011,9/8/2011,8/31/2041,30,Active,23634770.72,Half-Yearly,Not Applicable
+441,379358,POL-49970080,Term Guard 10,5/4/2014,5/30/2014,5/29/2016,2,Lapsed,777185.52,Monthly,Not Applicable
+442,613116,POL-90852032,Term Guard 10,9/8/2019,10/4/2019,10/3/2020,1,Cancelled,3468568.57,Monthly,Auto-Renew
+443,14154,POL-78450712,Health Shield Plus,6/20/2013,6/20/2013,6/15/2033,20,Active,12025645.72,Quarterly,Manual Renewal
+444,591168,POL-54376558,SME Business Shield,9/23/2013,10/3/2013,10/2/2018,5,Lapsed,8499042.19,Monthly,Not Applicable
+445,560585,POL-76498914,Health Shield Plus,11/14/2016,12/13/2016,12/10/2031,15,Renewed,40703461.37,Half-Yearly,Not Applicable
+446,811131,POL-40377519,Motor Comprehensive Gold,7/16/2013,7/25/2013,10/7/2026,13,Renewed,25316892.33,Monthly,Auto-Renew
+447,929959,POL-26289084,Term Guard 10,3/6/2015,3/19/2015,3/26/2025,10,Lapsed,6403455.63,Monthly,Not Applicable
+448,401586,POL-44232912,Wealth Builder Endowment,8/15/2010,9/11/2010,3/6/2028,17,Renewed,42971281.08,Quarterly,Manual Renewal
+449,731262,POL-15313248,Health Shield Plus,9/17/2010,9/26/2010,9/25/2013,3,Expired,24480800.02,Half-Yearly,Auto-Renew
+450,902560,POL-31505795,Term Guard 10,4/19/2011,5/9/2011,6/7/2023,12,Cancelled,2158651.37,Annually,Auto-Renew
+451,297474,POL-11040141,Term Guard 10,4/1/2013,4/3/2013,4/2/2016,3,Lapsed,14202608.99,Quarterly,Manual Renewal
+452,544129,POL-33708965,Term Guard 10,12/26/2017,1/12/2018,10/11/2024,6,Expired,21234711.97,Half-Yearly,Auto-Renew
+453,970021,POL-43630508,Family Life Protector,11/12/2014,11/29/2014,10/13/2028,13,Active,10113312.12,Monthly,Manual Renewal
+454,808190,POL-60425744,Wealth Builder Endowment,12/24/2019,1/12/2020,1/5/2045,25,Active,14129524.18,Annually,Auto-Renew
+455,601243,POL-16408497,Health Shield Plus,2/23/2018,3/3/2018,5/25/2023,5,Lapsed,13181083.77,Annually,Auto-Renew
+456,647019,POL-11807349,Kids Future Plan,10/14/2019,10/31/2019,10/27/2034,15,Active,47999057.3,Monthly,Not Applicable
+457,746215,POL-11521006,SME Business Shield,4/9/2012,4/17/2012,4/16/2017,5,Cancelled,7391267.82,Quarterly,Manual Renewal
+458,178830,POL-51880010,Pension Max,1/30/2015,2/28/2015,2/27/2018,3,Lapsed,13825923.64,Annually,Not Applicable
+459,290798,POL-52463963,Family Life Protector,9/9/2019,10/6/2019,10/5/2022,3,Expired,2862472.46,Half-Yearly,Auto-Renew
+460,360006,POL-17504819,Travel Global Cover,6/20/2018,7/17/2018,11/26/2024,6,Cancelled,33449337.85,Annually,Manual Renewal
+461,11546,POL-87570575,Kids Future Plan,9/14/2018,9/15/2018,9/9/2043,25,Renewed,22295312.98,Half-Yearly,Auto-Renew
+462,573159,POL-62600728,Wealth Builder Endowment,8/8/2010,9/1/2010,8/28/2025,15,Renewed,49581561.36,Monthly,Auto-Renew
+463,56313,POL-52544278,Term Guard 10,5/12/2014,6/1/2014,3/18/2024,9,Cancelled,36667622.56,Monthly,Manual Renewal
+464,365234,POL-22893159,Health Shield Plus,9/16/2011,9/24/2011,9/20/2026,15,Active,737020.76,Annually,Manual Renewal
+465,641857,POL-42019652,Wealth Builder Endowment,11/5/2010,11/19/2010,6/3/2025,14,Lapsed,23843716.25,Annually,Manual Renewal
+466,40465,POL-73855755,Wealth Builder Endowment,7/27/2019,8/7/2019,8/14/2023,4,Cancelled,25808986.47,Monthly,Manual Renewal
+467,655062,POL-71068904,Travel Global Cover,12/3/2011,12/8/2011,12/7/2013,2,Lapsed,23109136.26,Half-Yearly,Auto-Renew
+468,529137,POL-60150416,Kids Future Plan,10/5/2019,10/20/2019,10/13/2044,25,Renewed,32317336.14,Quarterly,Not Applicable
+469,108456,POL-15699855,Family Life Protector,3/14/2018,4/7/2018,4/6/2021,3,Expired,32465583.61,Annually,Auto-Renew
+470,505120,POL-71843790,Term Guard 10,1/9/2013,1/18/2013,1/17/2018,5,Expired,25238594.66,Quarterly,Manual Renewal
+471,510303,POL-12890842,Travel Global Cover,12/6/2011,12/29/2011,4/13/2027,15,Active,20486954.37,Annually,Auto-Renew
+472,10391,POL-53472801,Motor Comprehensive Gold,4/16/2018,5/10/2018,9/7/2028,10,Active,28047295.88,Half-Yearly,Manual Renewal
+473,610190,POL-72596719,Family Life Protector,4/1/2012,4/27/2012,4/20/2042,30,Active,2348586.13,Half-Yearly,Not Applicable
+474,900016,POL-49714446,SME Business Shield,6/22/2012,7/2/2012,6/29/2027,15,Renewed,1925221.05,Quarterly,Not Applicable
+475,648686,POL-32894130,Family Life Protector,4/23/2013,5/12/2013,5/10/2023,10,Lapsed,46869183.59,Quarterly,Auto-Renew
+476,38207,POL-85089556,Health Shield Plus,3/14/2017,4/10/2017,4/5/2037,20,Active,23988119.4,Monthly,Auto-Renew
+477,456973,POL-27646716,Health Shield Plus,5/3/2017,5/27/2017,5/26/2022,5,Expired,41858336.45,Annually,Auto-Renew
+478,568345,POL-94139669,Pension Max,1/22/2015,1/26/2015,1/18/2045,30,Renewed,23006522.33,Annually,Not Applicable
+479,35923,POL-44543500,Term Guard 10,6/8/2019,6/19/2019,6/18/2022,3,Cancelled,4268321.58,Annually,Manual Renewal
+480,721235,POL-73661590,Wealth Builder Endowment,3/29/2014,4/25/2014,4/22/2024,10,Cancelled,32714522.8,Annually,Auto-Renew
+481,545297,POL-68045345,Family Life Protector,7/8/2015,7/22/2015,8/1/2023,8,Expired,38801327.23,Monthly,Auto-Renew
+482,368504,POL-53590132,Wealth Builder Endowment,2/17/2018,2/23/2018,2/22/2023,5,Cancelled,28032372.48,Half-Yearly,Not Applicable
+483,345228,POL-93958267,Term Guard 10,9/15/2014,10/9/2014,3/30/2030,15,Renewed,25927184.87,Monthly,Auto-Renew
+484,248443,POL-95685537,Home Secure Standard,6/22/2012,7/19/2012,7/19/2015,3,Lapsed,20777263.82,Half-Yearly,Auto-Renew
+485,751725,POL-35230900,Family Life Protector,6/3/2018,6/5/2018,6/4/2023,5,Expired,19290512.95,Annually,Manual Renewal
+486,882418,POL-45408420,Term Guard 10,3/28/2020,4/7/2020,4/4/2035,15,Active,34474259.23,Annually,Manual Renewal
+487,536445,POL-69186853,Health Shield Plus,2/17/2017,2/21/2017,2/21/2020,3,Expired,13297256.03,Annually,Manual Renewal
+488,932990,POL-28121407,Home Secure Standard,4/25/2012,5/19/2012,5/18/2017,5,Cancelled,29690003.45,Quarterly,Manual Renewal
+489,819023,POL-74739130,Home Secure Standard,7/13/2016,7/30/2016,7/30/2018,2,Lapsed,2476534.45,Quarterly,Auto-Renew
+490,654623,POL-64207156,Motor Comprehensive Gold,2/9/2018,2/23/2018,2/22/2023,5,Lapsed,43945253.68,Annually,Not Applicable
+491,456837,POL-91228204,Family Life Protector,3/8/2018,3/20/2018,7/20/2023,5,Expired,49001557.28,Monthly,Not Applicable
+492,525102,POL-21552379,Term Guard 10,11/29/2019,12/21/2019,9/27/2022,2,Expired,47470275.23,Half-Yearly,Not Applicable
+493,169342,POL-14509216,Wealth Builder Endowment,10/11/2014,10/28/2014,12/8/2029,15,Active,20457927.29,Quarterly,Auto-Renew
+494,923536,POL-21147334,Health Shield Plus,12/11/2014,12/19/2014,12/19/2015,1,Cancelled,45197425.99,Quarterly,Manual Renewal
+495,218447,POL-72362452,Kids Future Plan,7/26/2014,8/2/2014,12/3/2022,8,Lapsed,11523464.85,Annually,Auto-Renew
+496,218682,POL-41921938,Health Shield Plus,1/19/2011,1/25/2011,1/17/2041,30,Active,37191965.15,Half-Yearly,Auto-Renew
+497,826791,POL-81727928,Pension Max,2/10/2016,2/25/2016,4/27/2024,8,Lapsed,25124266.71,Annually,Not Applicable
+498,576183,POL-34393876,Home Secure Standard,6/12/2011,6/27/2011,6/20/2036,25,Active,26389496.22,Annually,Not Applicable
+499,720277,POL-88489558,Kids Future Plan,10/17/2019,10/24/2019,4/10/2025,5,Expired,19347836.73,Monthly,Not Applicable
+500,792800,POL-73272853,Kids Future Plan,2/5/2014,2/19/2014,11/14/2022,8,Lapsed,23872782.81,Half-Yearly,Not Applicable
+501,362790,POL-22538612,Home Secure Standard,4/9/2016,5/4/2016,5/1/2031,15,Renewed,47493433.44,Quarterly,Not Applicable
+502,943300,POL-95592258,Health Shield Plus,11/18/2016,12/16/2016,12/14/2026,10,,27503485.57,Half-Yearly,Auto-Renew
+503,936922,POL-34922720,Motor Comprehensive Gold,1/18/2018,2/9/2018,2/9/2019,1,Expired,45160804.03,Monthly,Auto-Renew
+504,202377,POL-91424878,Health Shield Plus,4/29/2016,5/10/2016,1/16/2024,7,Expired,29687688.67,Monthly,Manual Renewal
+505,102885,POL-41680765,Home Secure Standard,12/26/2012,1/9/2013,1/2/2043,30,Active,34956951.29,Quarterly,Not Applicable
+506,768328,POL-10614730,Home Secure Standard,7/8/2015,7/8/2015,2/6/2024,8,Expired,10566499.83,Quarterly,Not Applicable
+507,752425,POL-96808799,Wealth Builder Endowment,5/26/2018,5/31/2018,3/14/2026,7,Renewed,30875373.81,Half-Yearly,Manual Renewal
+508,766004,POL-75697836,Health Shield Plus,6/13/2019,7/9/2019,8/27/2023,4,Cancelled,18244368.97,Half-Yearly,Auto-Renew
+509,950307,POL-83194903,Wealth Builder Endowment,4/8/2013,4/19/2013,4/19/2014,1,Expired,27662921.8,Annually,Not Applicable
+510,599910,POL-34748815,Home Secure Standard,10/20/2014,11/18/2014,11/15/2024,10,Lapsed,22200727.57,Half-Yearly,Auto-Renew
+511,306662,POL-59656157,Term Guard 10,8/15/2013,8/28/2013,8/27/2018,5,Cancelled,7084129.34,Monthly,Manual Renewal
+512,818426,POL-37205807,Health Shield Plus,9/29/2012,10/16/2012,10/16/2014,2,Cancelled,18067261.5,Quarterly,Not Applicable
+513,740014,POL-67504797,Kids Future Plan,10/8/2015,10/27/2015,10/23/2030,15,Renewed,38399724.09,Quarterly,Manual Renewal
+514,888507,POL-67745719,Wealth Builder Endowment,1/24/2012,1/29/2012,12/12/2022,10,Lapsed,27504746.33,Quarterly,Manual Renewal
+515,87579,POL-53440666,Travel Global Cover,2/3/2018,2/5/2018,2/4/2023,5,Cancelled,47359294.81,Annually,Auto-Renew
+516,448501,POL-97539527,Term Guard 10,5/20/2018,6/3/2018,12/13/2024,6,Expired,28683234.87,Monthly,Auto-Renew
+517,298324,POL-74526440,Travel Global Cover,8/1/2010,8/21/2010,8/18/2020,10,Expired,17304410.66,Annually,Not Applicable
+518,538676,POL-76772958,Pension Max,1/8/2016,1/19/2016,1/17/2021,5,Expired,38371884.37,Quarterly,Auto-Renew
+519,510252,POL-54845886,Family Life Protector,11/11/2016,12/8/2016,12/8/2018,2,Cancelled,1493103.11,Annually,Manual Renewal
+520,804947,POL-43923607,Health Shield Plus,2/26/2015,3/4/2015,1/16/2026,10,Active,42254637.48,Half-Yearly,Auto-Renew
+521,798671,POL-59902288,Home Secure Standard,9/25/2017,10/5/2017,6/4/2026,8,Renewed,36806779.5,Half-Yearly,Manual Renewal
+522,28794,POL-82717084,Motor Comprehensive Gold,7/16/2011,8/11/2011,11/28/2025,14,Renewed,21913140.47,Quarterly,Auto-Renew
+523,727240,POL-79643239,Home Secure Standard,1/30/2020,2/18/2020,2/17/2022,2,Expired,4066320.5,Annually,Not Applicable
+524,146462,POL-83313987,Pension Max,4/16/2018,5/3/2018,5/3/2019,1,Cancelled,7266116.18,Annually,Auto-Renew
+525,288218,POL-83442366,Motor Comprehensive Gold,6/6/2012,6/29/2012,6/28/2017,5,Lapsed,30305506.19,Quarterly,Auto-Renew
+526,719505,POL-94600482,Wealth Builder Endowment,12/22/2016,1/19/2017,1/19/2018,1,Lapsed,29424519.15,Monthly,Manual Renewal
+527,456536,POL-65067123,Pension Max,2/3/2015,2/4/2015,2/3/2017,2,Cancelled,15086725.78,Annually,Auto-Renew
+528,933224,POL-20731998,SME Business Shield,1/21/2016,2/20/2016,4/23/2023,7,Cancelled,38812190.12,Monthly,Auto-Renew
+529,308417,POL-86920982,Wealth Builder Endowment,3/16/2018,4/3/2018,4/2/2020,2,Cancelled,37023249.16,Quarterly,Not Applicable
+530,326870,POL-42873778,Term Guard 10,9/2/2017,9/8/2017,9/7/2020,3,Expired,11218957.89,Annually,Auto-Renew
+531,160236,POL-34276898,Home Secure Standard,8/23/2017,9/20/2017,9/19/2022,5,Cancelled,11067326.55,Annually,Manual Renewal
+532,174817,POL-34152804,Term Guard 10,4/28/2012,5/13/2012,5/3/2024,11,Cancelled,4831377.26,Half-Yearly,Manual Renewal
+533,939645,POL-84601838,SME Business Shield,11/12/2013,11/26/2013,11/24/2023,10,Expired,40830568.47,Quarterly,Not Applicable
+534,345209,POL-39619403,Wealth Builder Endowment,9/23/2019,10/10/2019,4/29/2023,3,Expired,3613770.92,Half-Yearly,Manual Renewal
+535,500632,POL-28480624,Kids Future Plan,5/21/2016,5/26/2016,5/21/2036,20,Renewed,39330182.22,Annually,Not Applicable
+536,867550,POL-69601507,Term Guard 10,10/28/2010,11/5/2010,10/11/2026,15,Active,26107121.73,Annually,Not Applicable
+537,293190,POL-12538604,Health Shield Plus,6/23/2015,7/7/2015,7/2/2035,20,Active,23494602.45,Quarterly,Manual Renewal
+538,892150,POL-15837756,Term Guard 10,6/21/2014,7/15/2014,7/17/2028,14,Renewed,4308095.79,Monthly,Manual Renewal
+539,837829,POL-46789270,Health Shield Plus,3/10/2012,3/14/2012,6/5/2029,17,Renewed,24607173.13,Annually,Manual Renewal
+540,894124,POL-73187704,Term Guard 10,3/10/2012,3/28/2012,5/10/2030,18,Renewed,27537330.99,Annually,Manual Renewal
+541,623914,POL-87513029,SME Business Shield,4/24/2012,5/2/2012,4/26/2037,25,Renewed,29297776.16,Quarterly,Not Applicable
+542,266892,POL-48403656,Wealth Builder Endowment,1/18/2016,2/3/2016,1/27/2041,25,Active,1681567.94,Quarterly,Auto-Renew
+543,875991,POL-96292501,Motor Comprehensive Gold,4/12/2016,5/2/2016,4/26/2041,25,Active,8090337.02,Quarterly,Not Applicable
+544,763146,POL-49896979,SME Business Shield,11/22/2019,11/22/2019,11/20/2024,5,Expired,48531949.11,Monthly,Auto-Renew
+545,287600,POL-37650797,SME Business Shield,11/6/2012,11/24/2012,4/27/2029,16,Renewed,19592814.31,Half-Yearly,Auto-Renew
+546,899235,POL-23776367,Kids Future Plan,6/14/2011,7/11/2011,2/2/2027,15,Active,32532772.1,Annually,Manual Renewal
+547,666608,POL-78242803,Home Secure Standard,11/22/2015,12/12/2015,11/10/2024,8,Cancelled,44579703.16,Monthly,Not Applicable
+548,979019,POL-43391463,Health Shield Plus,11/14/2015,12/12/2015,12/11/2018,3,Lapsed,45891327.19,Monthly,Auto-Renew
+549,470109,POL-33062039,Wealth Builder Endowment,12/24/2013,1/7/2014,1/2/2034,20,Active,2528343.75,Half-Yearly,Not Applicable
+550,775821,POL-73111594,SME Business Shield,10/25/2012,11/13/2012,10/16/2028,15,Active,26106417.18,Half-Yearly,Auto-Renew
+551,827259,POL-98468440,Wealth Builder Endowment,8/16/2013,9/6/2013,8/30/2043,30,Renewed,26401866.65,Half-Yearly,Manual Renewal
+552,185523,POL-17310949,Home Secure Standard,5/13/2018,5/13/2018,1/10/2025,6,Lapsed,28444706.97,Annually,Auto-Renew
+553,844668,POL-95396081,SME Business Shield,12/3/2017,12/13/2017,12/8/2037,20,Renewed,23550175.19,Half-Yearly,Auto-Renew
+554,328762,POL-18969998,Term Guard 10,2/28/2017,3/23/2017,3/23/2019,2,Lapsed,11930680.39,Annually,Manual Renewal
+555,172926,POL-63515284,Health Shield Plus,4/23/2014,5/7/2014,5/3/2029,15,Active,30445960.14,Quarterly,Auto-Renew
+556,120305,POL-20176659,Term Guard 10,4/16/2011,5/12/2011,8/31/2027,16,Active,37774589.02,Half-Yearly,Manual Renewal
+557,972666,POL-43761453,Kids Future Plan,8/31/2011,8/31/2011,3/10/2029,17,Renewed,10184797.76,Half-Yearly,Auto-Renew
+558,609628,POL-70233749,Family Life Protector,7/25/2015,8/11/2015,2/7/2026,10,Active,9442719.65,Annually,Manual Renewal
+559,506002,POL-17536786,Home Secure Standard,3/16/2020,3/30/2020,5/12/2025,5,Lapsed,2781623.36,Annually,Not Applicable
+560,637323,POL-72148571,Motor Comprehensive Gold,7/3/2020,7/10/2020,7/10/2022,2,Lapsed,46163001.18,Quarterly,Auto-Renew
+561,892478,POL-16303648,Family Life Protector,1/14/2012,1/22/2012,1/21/2015,3,Expired,6451706.28,Annually,Manual Renewal
+562,90481,POL-28304374,Kids Future Plan,6/28/2015,7/28/2015,7/24/2030,15,Renewed,14746348.15,Monthly,Not Applicable
+563,697715,POL-67207055,Wealth Builder Endowment,4/2/2014,4/19/2014,4/16/2024,10,Cancelled,41145308.41,Half-Yearly,Manual Renewal
+564,495273,POL-29025916,Motor Comprehensive Gold,1/10/2013,1/10/2013,2/12/2025,12,Lapsed,41745443.79,Annually,Not Applicable
+565,920763,POL-40369892,Travel Global Cover,10/20/2014,10/31/2014,10/28/2024,10,Cancelled,17376879.77,Monthly,Auto-Renew
+566,229075,POL-57684836,Wealth Builder Endowment,4/19/2015,5/4/2015,5/3/2018,3,Lapsed,20812961.95,Quarterly,Not Applicable
+567,570321,POL-23582823,Wealth Builder Endowment,8/28/2013,9/25/2013,4/19/2023,9,Expired,40563815.08,Annually,Auto-Renew
+568,786858,POL-43876540,Wealth Builder Endowment,2/12/2012,3/1/2012,11/1/2027,15,Active,26114604.67,Half-Yearly,Not Applicable
+569,982735,POL-67029300,SME Business Shield,5/3/2014,5/29/2014,5/21/2044,30,Active,36143945.07,Half-Yearly,Not Applicable
+570,983471,POL-92547802,Wealth Builder Endowment,1/22/2011,1/31/2011,1/25/2036,25,Renewed,22784896.96,Quarterly,Not Applicable
+571,722366,POL-35163912,Wealth Builder Endowment,2/16/2015,3/14/2015,3/7/2040,25,Renewed,30147080.24,Monthly,Manual Renewal
+572,819950,POL-34640564,Health Shield Plus,8/7/2015,8/9/2015,8/2/2040,25,Active,29549708.94,Half-Yearly,Auto-Renew
+573,892494,POL-38209880,Health Shield Plus,6/20/2012,6/30/2012,6/30/2015,3,Expired,36357068.85,Annually,Manual Renewal
+574,161852,POL-33811650,Family Life Protector,10/15/2013,11/1/2013,10/27/2033,20,Renewed,45335193.55,Half-Yearly,Auto-Renew
+575,536138,POL-88955903,Family Life Protector,4/20/2012,4/29/2012,4/22/2042,30,Active,27368533.04,Monthly,Not Applicable
+576,890603,POL-16531971,Wealth Builder Endowment,8/13/2010,9/11/2010,9/11/2011,1,Cancelled,14332931.65,Half-Yearly,Not Applicable
+577,642796,POL-82494622,Term Guard 10,7/19/2017,8/1/2017,9/8/2023,6,Expired,33039724.04,Half-Yearly,Manual Renewal
+578,290648,POL-48890491,Term Guard 10,2/2/2011,2/22/2011,2/19/2021,10,Expired,44759015.64,Quarterly,Not Applicable
+579,544000,POL-61361915,Wealth Builder Endowment,5/25/2011,6/24/2011,6/17/2036,25,Renewed,37587585.79,Half-Yearly,Not Applicable
+580,812789,POL-56322060,Motor Comprehensive Gold,9/11/2018,9/27/2018,9/24/2028,10,Renewed,42581131.11,Annually,Auto-Renew
+581,169387,POL-49084592,Family Life Protector,8/16/2010,8/24/2010,9/11/2028,18,Active,24129283.22,Monthly,Not Applicable
+582,690183,POL-94967364,Travel Global Cover,11/3/2014,11/23/2014,11/22/2019,5,Expired,3691291.68,Annually,Auto-Renew
+583,14426,POL-39104550,Kids Future Plan,12/6/2016,12/10/2016,12/7/2031,15,Renewed,7125826.93,Quarterly,Auto-Renew
+584,887333,POL-15203227,Pension Max,5/23/2018,6/4/2018,5/31/2033,15,Renewed,33239945.37,Monthly,Manual Renewal
+585,319909,POL-22247190,Home Secure Standard,5/4/2018,5/29/2018,5/28/2023,5,Cancelled,7414951.37,Annually,Not Applicable
+586,792486,POL-44037782,Home Secure Standard,8/15/2010,9/13/2010,8/19/2024,13,Expired,17756303.16,Quarterly,Manual Renewal
+587,668595,POL-66627356,Kids Future Plan,6/25/2016,7/5/2016,7/2/2031,15,Renewed,10740843.48,Quarterly,Auto-Renew
+588,982831,POL-50752592,Health Shield Plus,5/18/2017,6/15/2017,6/8/2047,30,Renewed,22675577.92,Annually,Auto-Renew
+589,671462,POL-17494089,Family Life Protector,11/12/2014,11/13/2014,3/23/2024,9,Expired,19123504.3,Annually,Manual Renewal
+590,126687,POL-86921428,Travel Global Cover,8/10/2014,8/14/2014,8/10/2029,15,Active,41227230.94,Half-Yearly,Auto-Renew
+591,727025,POL-64311679,SME Business Shield,12/30/2014,1/25/2015,1/24/2020,5,Expired,12873156.03,Half-Yearly,Not Applicable
+592,861423,POL-83025786,Wealth Builder Endowment,2/23/2019,2/26/2019,2/25/2024,5,Lapsed,30958464.48,Monthly,Not Applicable
+593,276495,POL-89893388,Wealth Builder Endowment,8/27/2015,9/8/2015,1/20/2028,12,Active,2433890.16,Annually,Auto-Renew
+594,164135,POL-10590261,Motor Comprehensive Gold,6/8/2012,6/21/2012,2/11/2030,17,Renewed,32443202.37,Quarterly,Manual Renewal
+595,82288,POL-91724919,Health Shield Plus,8/30/2017,9/22/2017,9/20/2027,10,Active,3738602.37,Monthly,Manual Renewal
+596,512442,POL-76608340,Motor Comprehensive Gold,8/26/2019,8/27/2019,3/24/2028,8,Renewed,9773712.16,Annually,Manual Renewal
+597,661532,POL-37253567,Motor Comprehensive Gold,10/13/2015,10/22/2015,8/23/2022,6,Expired,10778030.12,Half-Yearly,Not Applicable
+598,16613,POL-84985722,Term Guard 10,8/26/2011,8/27/2011,1/1/2024,12,Cancelled,7971315.85,Monthly,Manual Renewal
+599,39847,POL-81123313,Motor Comprehensive Gold,2/16/2020,3/3/2020,3/3/2023,3,Cancelled,34601293.09,Monthly,Manual Renewal
+600,281091,POL-85032704,SME Business Shield,8/13/2011,8/16/2011,11/17/2024,13,Lapsed,6394045.21,Half-Yearly,Not Applicable
+601,839475,POL-57461513,Term Guard 10,1/30/2013,2/19/2013,2/13/2038,25,Active,40939157.66,Monthly,Not Applicable
+602,391606,POL-51073660,Motor Comprehensive Gold,10/3/2011,10/24/2011,10/24/2024,13,Cancelled,3502970.22,Monthly,Auto-Renew
+603,331019,POL-87386572,Wealth Builder Endowment,5/7/2015,6/4/2015,8/28/2028,13,Active,45158917.94,Annually,Auto-Renew
+604,692053,POL-80405417,Travel Global Cover,11/9/2011,12/3/2011,12/1/2016,5,Expired,4539558.48,Quarterly,Not Applicable
+605,88991,POL-13223772,Health Shield Plus,11/4/2011,11/29/2011,11/28/2013,2,Lapsed,34676357.87,Quarterly,Manual Renewal
+606,998358,POL-46516980,Health Shield Plus,11/25/2017,12/11/2017,9/29/2024,6,Expired,22685069.37,Monthly,Auto-Renew
+607,505517,POL-31524405,Travel Global Cover,11/26/2018,12/3/2018,12/5/2022,4,,1527177.11,Monthly,Not Applicable
+608,325900,POL-41353761,Health Shield Plus,11/10/2015,12/8/2015,8/28/2023,7,Expired,29722367.5,Quarterly,Not Applicable
+609,534535,POL-57953381,Kids Future Plan,6/3/2020,6/13/2020,6/11/2030,10,Active,12536373.4,Half-Yearly,Not Applicable
+610,827695,POL-10712839,SME Business Shield,1/27/2012,2/11/2012,2/9/2025,13,Expired,10005073.04,Quarterly,Auto-Renew
+611,692238,POL-42509303,Travel Global Cover,3/17/2020,4/9/2020,3/24/2023,2,Cancelled,25050288.2,Annually,Not Applicable
+612,344614,POL-82412059,Travel Global Cover,9/19/2014,10/3/2014,7/10/2023,8,Expired,41065077.23,Quarterly,Not Applicable
+613,849501,POL-99666706,SME Business Shield,7/19/2013,8/9/2013,2/9/2024,10,Lapsed,21453781.94,Half-Yearly,Auto-Renew
+614,948213,POL-71528658,Home Secure Standard,5/1/2011,5/9/2011,5/8/2012,1,Lapsed,31454786.01,Annually,Manual Renewal
+615,823991,POL-34485733,Kids Future Plan,3/11/2016,3/27/2016,3/24/2031,15,Active,19327234.74,Half-Yearly,Manual Renewal
+616,50881,POL-65131413,Kids Future Plan,6/27/2015,7/4/2015,7/2/2020,5,Expired,16973569.29,Annually,Manual Renewal
+617,945051,POL-15711545,SME Business Shield,12/1/2019,12/1/2019,1/3/2027,7,Renewed,18298697.63,Annually,Not Applicable
+618,369903,POL-93079966,Travel Global Cover,11/7/2016,11/14/2016,11/14/2017,1,Expired,29587704.09,Annually,Manual Renewal
+619,948852,POL-77840469,SME Business Shield,4/3/2018,4/27/2018,2/24/2030,11,Active,19224853.95,Annually,Auto-Renew
+620,239727,POL-93143962,Health Shield Plus,11/7/2012,11/26/2012,7/19/2022,9,Expired,47494847.06,Half-Yearly,Auto-Renew
+621,122160,POL-57325049,SME Business Shield,11/13/2016,12/6/2016,12/1/2036,20,Renewed,13584693.75,Quarterly,Manual Renewal
+622,742125,POL-56410449,SME Business Shield,5/20/2011,6/5/2011,9/14/2024,13,Expired,13533446.47,Quarterly,Auto-Renew
+623,942372,POL-96968394,Pension Max,6/23/2019,6/30/2019,4/10/2028,8,Active,42598631.05,Monthly,Auto-Renew
+624,786358,POL-22985491,Kids Future Plan,5/16/2018,5/30/2018,12/2/2022,4,Cancelled,35054759.29,Quarterly,Auto-Renew
+625,498224,POL-41418525,Wealth Builder Endowment,3/29/2015,4/21/2015,11/14/2023,8,Lapsed,40470934.1,Quarterly,Not Applicable
+626,879193,POL-82229892,Travel Global Cover,7/7/2014,7/14/2014,3/28/2030,15,Renewed,25522154.62,Half-Yearly,Auto-Renew
+627,466487,POL-58020212,Home Secure Standard,12/15/2011,1/5/2012,4/27/2026,14,Renewed,27035031.85,Half-Yearly,Auto-Renew
+628,494433,POL-28470536,Motor Comprehensive Gold,11/11/2017,11/17/2017,3/28/2028,10,Active,13533884.02,Quarterly,Manual Renewal
+629,90975,POL-78562896,Travel Global Cover,12/18/2019,1/6/2020,1/4/2025,5,Expired,37710780,Annually,Auto-Renew
+630,70285,POL-40020952,Term Guard 10,9/20/2012,9/22/2012,8/26/2023,10,Expired,22665837.84,Annually,Not Applicable
+631,201694,POL-50106973,Kids Future Plan,11/14/2018,12/13/2018,9/22/2027,8,Renewed,25470253.68,Monthly,Manual Renewal
+632,286050,POL-63047167,Pension Max,7/22/2019,8/16/2019,12/11/2023,4,Cancelled,47082468.15,Quarterly,Not Applicable
+633,745101,POL-28053654,Home Secure Standard,4/25/2017,5/5/2017,4/29/2042,25,Renewed,25360241.76,Half-Yearly,Auto-Renew
+634,285768,POL-16933276,Family Life Protector,12/28/2017,1/10/2018,1/5/2038,20,Renewed,30623206.56,Annually,Manual Renewal
+635,806251,POL-47810088,Term Guard 10,9/1/2011,9/29/2011,5/26/2024,12,Cancelled,35268928.54,Monthly,Not Applicable
+636,636472,POL-44871861,Term Guard 10,1/3/2011,1/23/2011,1/19/2026,15,Active,49868868.45,Annually,Auto-Renew
+637,276165,POL-34151215,Motor Comprehensive Gold,10/6/2015,11/4/2015,11/3/2017,2,Expired,27188395.32,Half-Yearly,Not Applicable
+638,151635,POL-45656701,Pension Max,8/19/2014,9/6/2014,7/22/2023,8,Lapsed,38092670.19,Monthly,Auto-Renew
+639,66503,POL-38539925,Health Shield Plus,3/9/2015,3/14/2015,3/11/2025,10,Lapsed,29246177.31,Half-Yearly,Manual Renewal
+640,361948,POL-96889307,Health Shield Plus,9/27/2017,10/1/2017,3/31/2024,6,Lapsed,48967671.84,Half-Yearly,Not Applicable
+641,942878,POL-51468688,Health Shield Plus,8/13/2010,9/6/2010,8/31/2035,25,Renewed,38221090.38,Monthly,Manual Renewal
+642,337489,POL-32135903,Travel Global Cover,9/13/2013,9/19/2013,9/19/2014,1,Lapsed,48228072.4,Monthly,Manual Renewal
+643,345698,POL-74331544,Travel Global Cover,7/4/2019,7/17/2019,7/10/2044,25,Active,48617452.79,Monthly,Auto-Renew
+644,203733,POL-58328571,Motor Comprehensive Gold,9/12/2013,9/26/2013,9/25/2018,5,Expired,13416391.65,Monthly,Auto-Renew
+645,691243,POL-18854161,Family Life Protector,8/1/2017,8/28/2017,8/28/2018,1,Cancelled,9552044.18,Annually,Not Applicable
+646,769847,POL-94519824,Kids Future Plan,6/4/2017,6/24/2017,11/30/2023,6,Cancelled,35793843.93,Half-Yearly,Manual Renewal
+647,988528,POL-53763735,Kids Future Plan,4/3/2017,5/1/2017,4/25/2042,25,Active,30135240.29,Quarterly,Manual Renewal
+648,86634,POL-33601736,Pension Max,2/14/2020,3/13/2020,3/6/2050,30,Active,15764633.26,Half-Yearly,Manual Renewal
+649,504817,POL-26152400,Pension Max,2/25/2020,3/11/2020,3/11/2022,2,Cancelled,2705249.93,Monthly,Manual Renewal
+650,70714,POL-77918018,Home Secure Standard,4/24/2011,5/22/2011,5/4/2023,11,Expired,16070407.35,Quarterly,Not Applicable
+651,778328,POL-25974509,Health Shield Plus,10/26/2010,11/8/2010,3/20/2029,18,Active,16621894.58,Monthly,Not Applicable
+652,912039,POL-59943509,Wealth Builder Endowment,6/18/2019,6/23/2019,6/11/2030,10,Active,32118509.87,Monthly,Manual Renewal
+653,328923,POL-36954673,Kids Future Plan,11/10/2016,11/14/2016,11/14/2018,2,Lapsed,47354072.8,Half-Yearly,Manual Renewal
+654,463839,POL-52334666,Travel Global Cover,4/12/2014,5/7/2014,5/1/2039,25,Renewed,16203661.93,Annually,Auto-Renew
+655,658937,POL-73169270,Term Guard 10,9/19/2013,9/21/2013,10/29/2024,11,Cancelled,7569871.64,Monthly,Manual Renewal
+656,795720,POL-14813568,Wealth Builder Endowment,12/29/2018,1/21/2019,5/10/2029,10,Renewed,7419434.03,Quarterly,Manual Renewal
+657,590975,POL-55600547,Term Guard 10,2/5/2014,2/19/2014,9/17/2022,8,Lapsed,9126230.75,Annually,Manual Renewal
+658,39152,POL-38425784,Family Life Protector,6/4/2017,6/6/2017,5/31/2042,25,Active,22757661.07,Half-Yearly,Auto-Renew
+659,79611,POL-36953414,SME Business Shield,2/9/2013,2/10/2013,1/13/2024,10,Lapsed,4003991.99,Half-Yearly,Manual Renewal
+660,942431,POL-78675680,Home Secure Standard,9/7/2017,9/22/2017,9/17/2037,20,Active,17231413.02,Monthly,Not Applicable
+661,827679,POL-90389670,Wealth Builder Endowment,5/2/2015,5/24/2015,3/8/2023,7,Expired,27731683.27,Annually,Auto-Renew
+662,322803,POL-53766439,Pension Max,10/1/2017,10/23/2017,10/16/2047,30,Active,28145223.36,Quarterly,Manual Renewal
+663,764595,POL-98779033,Family Life Protector,7/18/2012,7/26/2012,7/24/2022,10,Cancelled,11979360.72,Monthly,Manual Renewal
+664,959095,POL-39746310,Home Secure Standard,8/22/2019,9/5/2019,9/27/2026,7,Active,42477419.89,Monthly,Manual Renewal
+665,820767,POL-92483766,Travel Global Cover,8/15/2017,8/16/2017,1/18/2029,11,Active,2511730.64,Annually,Manual Renewal
+666,432669,POL-90343952,Term Guard 10,12/6/2015,12/9/2015,12/8/2016,1,Cancelled,36782831.65,Monthly,Not Applicable
+667,487316,POL-54809236,Travel Global Cover,7/31/2012,8/10/2012,4/12/2027,14,Active,42576726.3,Quarterly,Not Applicable
+668,966994,POL-65723799,Motor Comprehensive Gold,8/5/2011,8/18/2011,9/19/2024,13,Cancelled,21655923.63,Monthly,Manual Renewal
+669,114773,POL-72724200,Travel Global Cover,3/20/2015,4/11/2015,4/26/2025,10,Cancelled,23056319.44,Annually,Manual Renewal
+670,670840,POL-89668801,Motor Comprehensive Gold,9/6/2010,9/6/2010,9/3/2020,10,Cancelled,3968457.5,Quarterly,Not Applicable
+671,176592,POL-13928440,Kids Future Plan,4/20/2016,5/11/2016,5/10/2021,5,Lapsed,47136675.05,Quarterly,Not Applicable
+672,13202,POL-27022250,Term Guard 10,10/23/2010,10/27/2010,8/8/2024,13,Expired,27025629.61,Annually,Auto-Renew
+673,149593,POL-96797003,Term Guard 10,7/20/2015,8/10/2015,4/7/2023,7,Lapsed,46416380.85,Quarterly,Not Applicable
+674,150465,POL-44816746,Term Guard 10,5/2/2017,6/1/2017,11/6/2024,7,Lapsed,49707572.11,Monthly,Not Applicable
+675,805535,POL-74000945,SME Business Shield,2/9/2018,3/8/2018,4/25/2028,10,Renewed,43851759.31,Half-Yearly,Manual Renewal
+676,380026,POL-97892104,Pension Max,8/10/2011,9/1/2011,11/28/2023,12,Cancelled,1781560.57,Annually,Auto-Renew
+677,845587,POL-58052036,Pension Max,2/21/2019,2/28/2019,6/24/2030,11,Active,41031445.63,Half-Yearly,Auto-Renew
+678,407206,POL-36355008,Health Shield Plus,4/29/2018,5/5/2018,7/12/2022,4,Cancelled,7152328.2,Half-Yearly,Manual Renewal
+679,396584,POL-94078332,Motor Comprehensive Gold,6/19/2017,7/13/2017,7/13/2018,1,Cancelled,7917222.43,Monthly,Auto-Renew
+680,650666,POL-72722919,Motor Comprehensive Gold,8/3/2011,8/16/2011,8/31/2024,13,Expired,48928185.09,Half-Yearly,Manual Renewal
+681,18440,POL-85536310,Family Life Protector,9/24/2017,9/28/2017,9/27/2022,5,Expired,8608626.29,Half-Yearly,Manual Renewal
+682,439187,POL-58059198,Travel Global Cover,10/6/2019,10/17/2019,10/15/2024,5,Cancelled,7968325.59,Annually,Auto-Renew
+683,340455,POL-40455146,Health Shield Plus,11/20/2017,12/14/2017,2/17/2026,8,Renewed,20886204.05,Annually,Not Applicable
+684,680531,POL-97385479,SME Business Shield,8/23/2017,8/27/2017,2/16/2028,10,Renewed,41650291.62,Half-Yearly,Auto-Renew
+685,437349,POL-67982582,SME Business Shield,10/8/2016,10/12/2016,12/1/2024,8,Lapsed,15208100.64,Annually,Auto-Renew
+686,477094,POL-99073235,Term Guard 10,10/13/2018,10/20/2018,2/24/2025,6,Lapsed,3128899.67,Annually,Manual Renewal
+687,586117,POL-93236104,Term Guard 10,4/6/2011,4/17/2011,4/13/2026,15,Active,42489216.58,Quarterly,Manual Renewal
+688,23157,POL-66311948,Health Shield Plus,1/1/2019,1/31/2019,1/26/2039,20,Renewed,48765229.06,Monthly,Not Applicable
+689,824879,POL-83154390,Wealth Builder Endowment,10/7/2015,10/9/2015,7/29/2022,6,Cancelled,24506932.32,Quarterly,Not Applicable
+690,549822,POL-86011547,Health Shield Plus,7/29/2019,8/4/2019,10/17/2024,5,Expired,30880086.98,Half-Yearly,Manual Renewal
+691,589999,POL-76114559,Health Shield Plus,10/1/2019,10/18/2019,10/10/2049,30,Active,34264592.86,Monthly,Not Applicable
+692,524656,POL-47650257,Family Life Protector,12/12/2012,12/30/2012,11/15/2022,9,Lapsed,49985272.9,Annually,Manual Renewal
+693,767356,POL-47147277,Travel Global Cover,2/7/2019,2/25/2019,8/25/2023,4,Expired,44179113.21,Annually,Not Applicable
+694,671394,POL-53586074,Kids Future Plan,2/5/2016,3/5/2016,10/13/2023,7,Lapsed,14665933.96,Annually,Auto-Renew
+695,145287,POL-64540785,Motor Comprehensive Gold,4/26/2016,5/20/2016,10/30/2029,13,Active,37009933.06,Annually,Manual Renewal
+696,227824,POL-42238159,Health Shield Plus,1/26/2016,2/7/2016,10/3/2023,7,Cancelled,34196683.58,Quarterly,Manual Renewal
+697,200276,POL-87518720,Pension Max,6/30/2020,7/7/2020,7/1/2045,25,Active,28743218.41,Quarterly,Not Applicable
+698,252054,POL-94719633,Pension Max,10/3/2010,10/24/2010,10/18/2035,25,Renewed,29573558.27,Monthly,Auto-Renew
+699,709842,POL-99474412,Wealth Builder Endowment,12/1/2019,12/17/2019,12/15/2024,5,Lapsed,8056753.71,Half-Yearly,Not Applicable
+700,116713,POL-49816464,SME Business Shield,8/2/2013,8/20/2013,8/18/2023,10,Expired,9043846.31,Half-Yearly,Auto-Renew
+701,407152,POL-54484264,Term Guard 10,8/24/2014,9/22/2014,8/25/2025,10,Active,5106286.2,Annually,Manual Renewal
+702,347357,POL-26563644,Travel Global Cover,8/31/2010,9/11/2010,9/8/2020,10,Expired,7759255.32,Monthly,Not Applicable
+703,147449,POL-73851074,Kids Future Plan,3/8/2019,3/12/2019,1/22/2024,4,Cancelled,9510496.18,Annually,Not Applicable
+704,686392,POL-54778311,SME Business Shield,7/9/2011,7/16/2011,7/15/2014,3,Cancelled,20006191.27,Monthly,Auto-Renew
+705,509151,POL-41328634,Home Secure Standard,11/8/2011,11/24/2011,11/17/2036,25,Active,44492801.6,Half-Yearly,Auto-Renew
+706,810584,POL-80036630,Travel Global Cover,10/1/2018,10/21/2018,10/17/2033,15,Renewed,49809088.97,Half-Yearly,Manual Renewal
+707,10542,POL-65326636,Wealth Builder Endowment,5/4/2019,5/20/2019,1/31/2026,6,Renewed,6893855.61,Monthly,Manual Renewal
+708,656934,POL-70914604,Home Secure Standard,1/22/2016,2/15/2016,4/7/2024,8,Cancelled,44262921.58,Monthly,Manual Renewal
+709,362176,POL-78188383,Health Shield Plus,8/2/2011,8/19/2011,10/16/2022,11,Cancelled,1648900.77,Half-Yearly,Manual Renewal
+710,428510,POL-31491797,Home Secure Standard,2/8/2013,3/9/2013,3/2/2043,30,Renewed,35343249.87,Monthly,Manual Renewal
+711,681239,POL-64461609,Term Guard 10,12/4/2015,1/2/2016,1/1/2017,1,Expired,17347666.47,Quarterly,Manual Renewal
+712,857965,POL-85242053,Motor Comprehensive Gold,9/29/2019,10/9/2019,10/8/2022,3,Cancelled,40198805.89,Quarterly,Not Applicable
+713,750698,POL-45921022,Term Guard 10,10/16/2016,11/1/2016,11/1/2019,3,Expired,30327651.11,Quarterly,Manual Renewal
+714,615629,POL-83164632,Kids Future Plan,5/29/2019,6/5/2019,9/20/2024,5,Lapsed,5853708.72,Quarterly,Auto-Renew
+715,54396,POL-98883642,Travel Global Cover,1/2/2013,1/16/2013,1/13/2028,15,Renewed,20943424.59,Quarterly,Auto-Renew
+716,460960,POL-77848317,Travel Global Cover,10/22/2017,11/1/2017,10/30/2027,10,Renewed,34849302.23,Half-Yearly,Auto-Renew
+717,809154,POL-96756860,Kids Future Plan,5/8/2013,5/8/2013,5/4/2028,15,Renewed,39559819.24,Half-Yearly,Manual Renewal
+718,52014,POL-37627858,Kids Future Plan,9/2/2014,9/17/2014,9/9/2044,30,Renewed,39281405.31,Half-Yearly,Not Applicable
+719,11685,POL-37635031,Kids Future Plan,7/3/2018,7/21/2018,7/20/2020,2,Cancelled,33050638.78,Monthly,Auto-Renew
+720,818174,POL-19072906,Kids Future Plan,7/28/2012,8/23/2012,8/18/2032,20,Active,48636343.47,Monthly,Manual Renewal
+721,665954,POL-11909933,Term Guard 10,10/20/2017,10/21/2017,4/14/2025,7,Lapsed,22212227.17,Half-Yearly,Auto-Renew
+722,432445,POL-35068285,Travel Global Cover,5/25/2017,6/22/2017,10/24/2024,7,Lapsed,10364774.23,Monthly,Auto-Renew
+723,809157,POL-84296507,Family Life Protector,9/11/2016,9/25/2016,5/5/2023,6,Expired,2320031.31,Quarterly,Auto-Renew
+724,295716,POL-51565280,Travel Global Cover,10/29/2018,11/17/2018,6/2/2025,6,Cancelled,13245789.41,Half-Yearly,Not Applicable
+725,37556,POL-54382291,Pension Max,10/12/2010,10/21/2010,10/20/2013,3,Cancelled,24141482.7,Monthly,Auto-Renew
+726,149705,POL-32134583,Kids Future Plan,9/12/2016,9/16/2016,9/13/2031,15,Renewed,17530913.83,Monthly,Manual Renewal
+727,136973,POL-47012784,Home Secure Standard,6/23/2017,7/22/2017,3/21/2023,5,Lapsed,25289803.92,Half-Yearly,Not Applicable
+728,187069,POL-50434498,Home Secure Standard,4/22/2012,5/14/2012,5/12/2022,10,Lapsed,11576908.39,Quarterly,Auto-Renew
+729,287872,POL-82935419,Term Guard 10,3/23/2014,4/4/2014,8/13/2028,14,Renewed,30324852.17,Half-Yearly,Manual Renewal
+730,183560,POL-43030254,Pension Max,10/29/2016,11/9/2016,4/2/2030,13,Renewed,17297653.52,Quarterly,Not Applicable
+731,661695,POL-87172718,Term Guard 10,6/1/2019,6/25/2019,9/23/2025,6,Active,21829585.51,Monthly,Not Applicable
+732,696237,POL-12217406,Health Shield Plus,5/2/2016,5/12/2016,5/9/2031,15,Renewed,25842421.91,Annually,Not Applicable
+733,910577,POL-23247574,Travel Global Cover,12/30/2015,1/6/2016,3/6/2023,7,Expired,11232769.25,Quarterly,Not Applicable
+734,465684,POL-86010705,Health Shield Plus,6/28/2018,7/24/2018,7/18/2043,25,Active,40395848.3,Half-Yearly,Manual Renewal
+735,904289,POL-50081824,Home Secure Standard,2/6/2020,2/11/2020,2/10/2022,2,Lapsed,48183679.52,Quarterly,Not Applicable
+736,257224,POL-52403006,Term Guard 10,6/26/2018,6/28/2018,9/7/2024,6,Cancelled,38122571.84,Monthly,Manual Renewal
+737,363304,POL-53519870,Travel Global Cover,8/15/2013,8/15/2013,6/10/2024,10,Cancelled,5169087.16,Annually,Auto-Renew
+738,15250,POL-21272958,Motor Comprehensive Gold,3/6/2020,3/30/2020,3/24/2045,25,Active,30986488.37,Half-Yearly,Not Applicable
+739,835031,POL-45089775,Pension Max,11/5/2013,11/30/2013,11/29/2018,5,Expired,49973646.29,Monthly,Auto-Renew
+740,850484,POL-77733545,Pension Max,5/20/2016,6/15/2016,6/15/2018,2,Expired,3739087.76,Half-Yearly,Manual Renewal
+741,238275,POL-28754230,Term Guard 10,3/16/2016,3/29/2016,3/26/2031,15,Renewed,3928942.42,Annually,Manual Renewal
+742,812606,POL-99728597,Motor Comprehensive Gold,9/3/2012,9/7/2012,10/8/2023,11,Expired,19774494.74,Quarterly,Manual Renewal
+743,405760,POL-57077317,Health Shield Plus,7/11/2012,8/6/2012,11/6/2028,16,Active,8336553.21,Monthly,Manual Renewal
+744,473220,POL-39554970,Home Secure Standard,4/3/2013,4/7/2013,9/19/2028,15,Renewed,3885274.73,Monthly,Manual Renewal
+745,691620,POL-58122944,Wealth Builder Endowment,9/24/2014,9/27/2014,11/4/2024,10,Expired,46298726.73,Half-Yearly,Not Applicable
+746,977394,POL-31388036,Motor Comprehensive Gold,10/29/2016,11/1/2016,11/1/2019,3,Cancelled,33518211.67,Monthly,Not Applicable
+747,835334,POL-79736904,Health Shield Plus,4/7/2015,4/10/2015,10/20/2022,7,Expired,21823038.28,Monthly,Manual Renewal
+748,737188,POL-51803893,SME Business Shield,11/30/2016,12/18/2016,6/17/2029,12,Renewed,25954641.7,Quarterly,Not Applicable
+749,652546,POL-67474180,Wealth Builder Endowment,9/15/2018,10/9/2018,11/11/2022,4,Cancelled,37795601.23,Annually,Manual Renewal
+750,413136,POL-40085752,SME Business Shield,7/31/2015,8/27/2015,8/24/2025,10,Renewed,42628137.61,Quarterly,Not Applicable
+751,104595,POL-71327171,Family Life Protector,5/16/2014,5/30/2014,5/29/2019,5,Cancelled,12098938.82,Annually,Manual Renewal
+752,689212,POL-28809367,Term Guard 10,10/21/2018,11/4/2018,11/3/2020,2,Cancelled,44802745.78,Monthly,Manual Renewal
+753,663125,POL-65040278,Health Shield Plus,6/26/2013,7/3/2013,4/17/2029,15,Active,1794615.19,Quarterly,Not Applicable
+754,361077,POL-32619046,Wealth Builder Endowment,7/31/2015,8/14/2015,8/14/2025,10,,2393257.91,Half-Yearly,Manual Renewal
+755,963368,POL-51196777,Term Guard 10,9/17/2017,10/3/2017,7/11/2022,4,Expired,39997219.46,Monthly,Not Applicable
+756,983351,POL-67212650,Health Shield Plus,12/10/2019,12/10/2019,4/13/2024,4,Lapsed,36554963.72,Annually,Not Applicable
+757,302456,POL-54650723,Home Secure Standard,11/6/2011,11/22/2011,11/21/2012,1,Expired,16171093.74,Monthly,Not Applicable
+758,445907,POL-30676154,Health Shield Plus,6/10/2018,7/6/2018,7/1/2038,20,Renewed,2442712.67,Monthly,Auto-Renew
+759,318522,POL-75131428,Health Shield Plus,10/15/2014,10/28/2014,9/5/2024,9,Expired,41868356.36,Half-Yearly,Auto-Renew
+760,998630,POL-83700755,Health Shield Plus,10/12/2014,11/8/2014,12/27/2026,12,Renewed,10491563.05,Quarterly,Not Applicable
+761,602355,POL-43266678,Pension Max,6/23/2011,7/4/2011,7/1/2021,10,Expired,45707173.47,Half-Yearly,Auto-Renew
+762,209780,POL-97424562,Health Shield Plus,4/2/2013,4/11/2013,5/29/2030,17,Renewed,15313751.53,Monthly,Manual Renewal
+763,82586,POL-94338319,Kids Future Plan,4/2/2011,4/4/2011,3/27/2041,30,Renewed,38161523.97,Half-Yearly,Not Applicable
+764,690167,POL-57607741,Term Guard 10,11/13/2013,12/2/2013,9/11/2024,10,Lapsed,11761683.65,Monthly,Manual Renewal
+765,872366,POL-34565776,Health Shield Plus,4/17/2018,5/14/2018,5/11/2028,10,Active,40231862.58,Quarterly,Manual Renewal
+766,264013,POL-87116688,Home Secure Standard,6/9/2020,6/19/2020,8/11/2025,5,Renewed,16664040.01,Annually,Not Applicable
+767,136621,POL-59472508,Pension Max,5/25/2011,6/16/2011,10/5/2028,17,Renewed,13335723.93,Half-Yearly,Manual Renewal
+768,263043,POL-36172961,Travel Global Cover,7/29/2010,8/17/2010,12/23/2023,13,Expired,9325645.68,Half-Yearly,Manual Renewal
+769,393606,POL-64619664,Health Shield Plus,4/19/2020,4/24/2020,4/24/2021,1,Lapsed,29313704.39,Annually,Not Applicable
+770,125778,POL-91027027,Motor Comprehensive Gold,5/1/2019,5/28/2019,5/21/2044,25,Active,43542443.28,Annually,Not Applicable
+771,464089,POL-44503126,Travel Global Cover,5/2/2011,5/24/2011,5/23/2014,3,Cancelled,25772971.48,Annually,Auto-Renew
+772,928741,POL-21299609,SME Business Shield,3/31/2013,4/4/2013,2/17/2023,9,Lapsed,47540960.57,Monthly,Auto-Renew
+773,155169,POL-83803373,Home Secure Standard,4/3/2012,4/10/2012,6/12/2024,12,Lapsed,36523107.68,Half-Yearly,Auto-Renew
+774,355757,POL-27101742,Travel Global Cover,5/10/2017,5/25/2017,12/31/2022,5,Expired,17572580.03,Half-Yearly,Manual Renewal
+775,678480,POL-35866104,Health Shield Plus,9/3/2012,9/29/2012,1/1/2024,11,Lapsed,29191912.48,Annually,Not Applicable
+776,741371,POL-80977843,Wealth Builder Endowment,5/5/2016,6/4/2016,10/16/2023,7,Expired,29935501.83,Annually,Not Applicable
+777,57735,POL-39012454,Motor Comprehensive Gold,2/6/2013,2/6/2013,12/16/2022,9,Lapsed,22147888.2,Monthly,Auto-Renew
+778,574036,POL-14574348,SME Business Shield,6/15/2017,6/26/2017,6/21/2037,20,Active,23126092.2,Monthly,Not Applicable
+779,586605,POL-82268492,Health Shield Plus,2/28/2018,3/30/2018,12/28/2029,11,Renewed,28740125.34,Annually,Manual Renewal
+780,280030,POL-35236280,Travel Global Cover,1/6/2011,1/13/2011,5/7/2025,14,Lapsed,32808011.95,Quarterly,Manual Renewal
+781,107741,POL-79293786,Term Guard 10,2/3/2011,3/4/2011,3/1/2021,10,Lapsed,19373755.41,Monthly,Not Applicable
+782,156647,POL-14187153,Travel Global Cover,1/30/2017,2/1/2017,2/1/2020,3,Expired,16396302.13,Monthly,Auto-Renew
+783,149294,POL-86252214,SME Business Shield,10/24/2010,11/3/2010,11/2/2013,3,Lapsed,15814874.22,Monthly,Manual Renewal
+784,989715,POL-10997246,Home Secure Standard,12/11/2010,12/13/2010,7/19/2024,13,Expired,24347933,Monthly,Auto-Renew
+785,771805,POL-61094714,Wealth Builder Endowment,1/30/2013,2/20/2013,12/28/2024,11,Lapsed,31149201.65,Quarterly,Not Applicable
+786,749140,POL-10344990,Health Shield Plus,4/15/2018,5/12/2018,4/29/2025,6,Expired,10190311.93,Half-Yearly,Manual Renewal
+787,621264,POL-71027537,Travel Global Cover,4/23/2018,5/22/2018,8/7/2024,6,Lapsed,25439196.7,Monthly,Manual Renewal
+788,625969,POL-87413565,Kids Future Plan,5/4/2016,6/2/2016,6/2/2018,2,Cancelled,17705031.27,Annually,Not Applicable
+789,733872,POL-50748891,Pension Max,7/14/2011,8/10/2011,12/25/2029,18,Renewed,37072986.12,Monthly,Not Applicable
+790,588962,POL-37764948,Family Life Protector,10/9/2013,10/10/2013,10/3/2043,30,Renewed,40998369.26,Quarterly,Not Applicable
+791,332014,POL-21683334,Motor Comprehensive Gold,12/19/2011,1/17/2012,3/18/2028,16,Renewed,28913900.83,Half-Yearly,Auto-Renew
+792,91202,POL-29474489,Motor Comprehensive Gold,12/3/2013,12/4/2013,12/3/2018,5,Cancelled,21687071.41,Half-Yearly,Auto-Renew
+793,948730,POL-93245482,Health Shield Plus,4/21/2012,5/4/2012,5/2/2022,10,Cancelled,17039704.61,Annually,Auto-Renew
+794,330914,POL-90018272,SME Business Shield,1/27/2017,2/7/2017,2/7/2018,1,Cancelled,37757094.6,Annually,Manual Renewal
+795,864630,POL-46126541,Health Shield Plus,9/13/2010,9/16/2010,12/20/2027,17,Active,20265554.47,Monthly,Not Applicable
+796,615541,POL-43107377,Pension Max,2/12/2014,2/24/2014,2/18/2039,25,Active,16014515.33,Annually,Manual Renewal
+797,28613,POL-83367377,Health Shield Plus,8/6/2013,8/30/2013,8/29/2018,5,Lapsed,1636331.92,Monthly,Manual Renewal
+798,738855,POL-98759713,Pension Max,6/1/2014,6/24/2014,6/26/2029,15,Renewed,44789774.96,Quarterly,Auto-Renew
+799,693078,POL-49793460,SME Business Shield,9/6/2010,10/2/2010,9/29/2020,10,Lapsed,2012073.17,Quarterly,Auto-Renew
+800,157868,POL-45647486,Pension Max,4/27/2011,5/8/2011,8/16/2022,11,Expired,35597634.38,Annually,Not Applicable
+801,291720,POL-22778419,SME Business Shield,3/26/2019,3/30/2019,1/14/2029,9,Renewed,35595557.39,Half-Yearly,Manual Renewal
+802,409494,POL-36156797,Wealth Builder Endowment,9/21/2015,9/25/2015,9/24/2017,2,Cancelled,4082148.55,Annually,Auto-Renew
+803,186443,POL-41124906,Motor Comprehensive Gold,8/5/2019,8/31/2019,8/27/2034,15,Renewed,5448373.91,Half-Yearly,Manual Renewal
+804,747101,POL-68536360,Health Shield Plus,9/5/2012,9/8/2012,6/8/2024,11,Expired,12243694.01,Monthly,Auto-Renew
+805,915435,POL-26302595,Term Guard 10,6/18/2017,7/15/2017,7/14/2022,5,Cancelled,11373524.69,Monthly,Auto-Renew
+806,89581,POL-75188973,Health Shield Plus,3/21/2013,3/22/2013,3/22/2015,2,Expired,13374936.73,Monthly,Not Applicable
+807,10431,POL-11137666,SME Business Shield,7/2/2015,7/8/2015,9/7/2022,7,Expired,44230514.66,Annually,Manual Renewal
+808,753354,POL-87251635,Kids Future Plan,3/29/2016,4/8/2016,4/2/2041,25,Active,29633796.92,Annually,Manual Renewal
+809,967448,POL-52819855,Motor Comprehensive Gold,10/23/2013,11/11/2013,11/7/2028,15,Active,48563046.43,Quarterly,Auto-Renew
+810,967748,POL-99270417,Health Shield Plus,3/29/2015,4/23/2015,4/20/2025,10,Lapsed,41003344.36,Half-Yearly,Not Applicable
+811,36662,POL-72768747,Pension Max,11/3/2016,11/13/2016,9/21/2022,5,Cancelled,2097413.33,Annually,Not Applicable
+812,741204,POL-51531038,Travel Global Cover,5/12/2017,5/31/2017,5/30/2020,3,Expired,27252087.74,Quarterly,Not Applicable
+813,634285,POL-31372411,Kids Future Plan,10/31/2011,11/29/2011,11/28/2014,3,Expired,45162040.38,Monthly,Not Applicable
+814,287993,POL-68398757,SME Business Shield,9/6/2012,9/7/2012,9/1/2037,25,Renewed,791328.57,Monthly,Manual Renewal
+815,940421,POL-50962834,Health Shield Plus,9/12/2012,9/20/2012,9/18/2022,10,Lapsed,27604158.68,Annually,Not Applicable
+816,305653,POL-63996631,Pension Max,10/16/2010,10/21/2010,10/13/2040,30,Renewed,6562880.79,Half-Yearly,Manual Renewal
+817,522924,POL-49265669,SME Business Shield,8/13/2010,9/9/2010,9/9/2011,1,Cancelled,29925028,Quarterly,Manual Renewal
+818,224241,POL-88387806,Family Life Protector,9/2/2010,9/12/2010,9/6/2035,25,Active,847574.46,Monthly,Manual Renewal
+819,801275,POL-15350526,Kids Future Plan,2/22/2016,3/11/2016,3/5/2041,25,Renewed,7190449.44,Half-Yearly,Not Applicable
+820,126447,POL-32271830,SME Business Shield,8/9/2018,8/24/2018,8/24/2019,1,Lapsed,25125862.17,Annually,Auto-Renew
+821,393781,POL-30427689,Wealth Builder Endowment,5/11/2020,5/17/2020,2/13/2027,6,Renewed,15759239.54,Annually,Auto-Renew
+822,957432,POL-97938766,Travel Global Cover,4/14/2012,4/28/2012,4/23/2032,20,Renewed,31269434.73,Monthly,Auto-Renew
+823,520002,POL-65051868,Term Guard 10,2/25/2016,3/20/2016,7/13/2028,12,Active,20489140.49,Half-Yearly,Manual Renewal
+824,649200,POL-81189493,Wealth Builder Endowment,12/18/2012,1/1/2013,8/15/2027,14,Active,22673580.73,Monthly,Manual Renewal
+825,491917,POL-16849533,Travel Global Cover,5/27/2012,5/30/2012,4/14/2025,12,Cancelled,26369573.51,Monthly,Auto-Renew
+826,669571,POL-12793347,Pension Max,3/31/2011,4/10/2011,4/9/2013,2,Expired,49430140.79,Monthly,Not Applicable
+827,558718,POL-38351212,Wealth Builder Endowment,9/6/2010,9/20/2010,9/14/2035,25,Renewed,4698983.24,Monthly,Not Applicable
+828,714262,POL-79174153,Term Guard 10,9/22/2013,10/16/2013,10/15/2018,5,Cancelled,33587624.94,Quarterly,Manual Renewal
+829,808553,POL-37746392,Wealth Builder Endowment,12/3/2018,12/12/2018,9/18/2023,4,Cancelled,22201161.57,Monthly,Manual Renewal
+830,784611,POL-62803463,SME Business Shield,2/19/2016,3/11/2016,12/23/2024,8,Expired,32992582.67,Monthly,Manual Renewal
+831,476314,POL-65796504,Motor Comprehensive Gold,4/10/2018,4/19/2018,4/16/2028,10,Active,6831940.48,Monthly,Manual Renewal
+832,873477,POL-66595046,Kids Future Plan,8/29/2014,9/23/2014,8/23/2024,9,Expired,6690117.75,Quarterly,Auto-Renew
+833,380984,POL-77545363,Travel Global Cover,5/16/2018,5/19/2018,5/14/2038,20,Renewed,9288543.84,Half-Yearly,Manual Renewal
+834,173425,POL-78582417,Health Shield Plus,2/24/2011,2/27/2011,2/26/2014,3,Cancelled,27047364.88,Half-Yearly,Auto-Renew
+835,574563,POL-82615841,Home Secure Standard,9/6/2015,9/6/2015,5/31/2023,7,Expired,8458835.35,Monthly,Manual Renewal
+836,354822,POL-72148628,Family Life Protector,10/12/2019,10/23/2019,10/22/2020,1,Cancelled,19803205.44,Half-Yearly,Manual Renewal
+837,422952,POL-58648305,Motor Comprehensive Gold,7/15/2011,8/6/2011,8/1/2031,20,Active,31556497.16,Annually,Not Applicable
+838,522281,POL-18924280,Family Life Protector,11/27/2015,12/11/2015,12/10/2018,3,Cancelled,41002738.38,Annually,Not Applicable
+839,609672,POL-79919120,SME Business Shield,3/11/2020,3/12/2020,3/5/2050,30,Renewed,18736788.36,Quarterly,Manual Renewal
+840,984600,POL-61863603,Term Guard 10,5/31/2013,6/10/2013,3/2/2025,11,Lapsed,20199549.75,Quarterly,Manual Renewal
+841,151749,POL-42409860,Pension Max,10/31/2016,11/4/2016,10/29/2041,25,Renewed,10268769.84,Half-Yearly,Auto-Renew
+842,520350,POL-70651175,Pension Max,10/16/2015,10/18/2015,10/13/2035,20,Active,12140343.67,Quarterly,Not Applicable
+843,886575,POL-61708620,Wealth Builder Endowment,7/22/2014,7/30/2014,7/25/2034,20,Renewed,25169903.08,Half-Yearly,Auto-Renew
+844,919642,POL-30142807,Term Guard 10,9/9/2010,10/3/2010,10/18/2022,12,Expired,1997781.64,Quarterly,Manual Renewal
+845,96306,POL-40366841,Motor Comprehensive Gold,11/17/2017,12/11/2017,10/29/2023,5,Lapsed,2428614.33,Annually,Not Applicable
+846,116197,POL-43127058,Motor Comprehensive Gold,12/13/2014,12/28/2014,9/27/2023,8,Lapsed,30853922.75,Monthly,Auto-Renew
+847,501598,POL-45237574,Motor Comprehensive Gold,9/17/2016,9/22/2016,9/15/2046,30,Renewed,10885789.3,Monthly,Not Applicable
+848,902625,POL-89604581,Home Secure Standard,9/12/2012,10/10/2012,3/23/2026,13,Renewed,49984356.46,Annually,Not Applicable
+849,753804,POL-56900401,Home Secure Standard,11/1/2012,11/22/2012,4/9/2025,12,Lapsed,33774928.69,Half-Yearly,Not Applicable
+850,782442,POL-45916090,Term Guard 10,5/17/2012,6/11/2012,6/11/2014,2,Lapsed,17924842.14,Monthly,Not Applicable
+851,956487,POL-85212844,Kids Future Plan,5/2/2015,5/14/2015,4/28/2030,14,Active,22458642.68,Annually,Manual Renewal
+852,941914,POL-12576941,Pension Max,6/7/2015,7/3/2015,1/11/2023,7,Cancelled,28470082.29,Annually,Auto-Renew
+853,787966,POL-94690720,Family Life Protector,12/3/2014,12/4/2014,11/28/2039,25,Renewed,23864944.48,Annually,Not Applicable
+854,717830,POL-89060364,Motor Comprehensive Gold,12/25/2011,1/6/2012,12/29/2041,30,Active,34008589.84,Annually,Auto-Renew
+855,41757,POL-36266577,Travel Global Cover,7/26/2015,7/29/2015,7/28/2018,3,Lapsed,27754748.56,Annually,Auto-Renew
+856,651418,POL-78502660,Pension Max,7/6/2015,8/2/2015,7/2/2027,11,Active,3479216.29,Monthly,Auto-Renew
+857,54128,POL-26453557,Travel Global Cover,12/26/2016,1/16/2017,4/1/2025,8,Lapsed,25998041.08,Annually,Auto-Renew
+858,133174,POL-28151732,Term Guard 10,5/23/2018,5/28/2018,2/18/2025,6,Lapsed,13932985.14,Monthly,Not Applicable
+859,312513,POL-16168965,Health Shield Plus,6/8/2016,6/18/2016,5/26/2025,8,Expired,8751912.46,Quarterly,Manual Renewal
+860,231688,POL-74290030,Motor Comprehensive Gold,5/12/2015,6/7/2015,6/2/2035,20,Renewed,32112880.05,Half-Yearly,Auto-Renew
+861,962572,POL-38640348,SME Business Shield,9/13/2019,9/27/2019,2/20/2027,7,Active,35836239.18,Annually,Not Applicable
+862,610275,POL-75584492,Motor Comprehensive Gold,3/31/2016,4/8/2016,4/8/2018,2,Expired,16757446.07,Annually,Not Applicable
+863,718080,POL-91942047,Kids Future Plan,6/9/2020,6/17/2020,6/14/2035,15,Active,3409402.84,Monthly,Not Applicable
+864,651283,POL-91201527,Wealth Builder Endowment,12/19/2015,12/25/2015,8/23/2023,7,Expired,5081302.9,Annually,Not Applicable
+865,797137,POL-86798983,Home Secure Standard,5/17/2017,5/24/2017,1/3/2025,7,Cancelled,38192247.29,Annually,Auto-Renew
+866,204528,POL-21567980,Home Secure Standard,9/3/2019,9/22/2019,9/21/2022,3,Lapsed,19466313.2,Monthly,Manual Renewal
+867,49051,POL-30212477,Family Life Protector,6/27/2018,7/9/2018,7/8/2023,5,Lapsed,46707736.01,Monthly,Auto-Renew
+868,186101,POL-89554505,Motor Comprehensive Gold,9/15/2012,10/1/2012,10/1/2013,1,Lapsed,49158356.8,Monthly,Manual Renewal
+869,29911,POL-71428456,Kids Future Plan,8/25/2014,9/4/2014,9/3/2019,5,Lapsed,37600612.64,Annually,Auto-Renew
+870,313653,POL-58020730,Health Shield Plus,8/2/2016,8/26/2016,8/21/2036,20,Active,42414217.05,Annually,Manual Renewal
+871,622900,POL-32084277,Kids Future Plan,9/10/2013,9/26/2013,9/19/2043,30,Renewed,37199641.27,Monthly,Not Applicable
+872,342335,POL-26872576,Term Guard 10,10/17/2011,11/10/2011,5/5/2023,11,Expired,5506615.15,Half-Yearly,Auto-Renew
+873,770559,POL-67636808,Family Life Protector,5/11/2011,5/19/2011,4/6/2027,15,Renewed,27534283.7,Half-Yearly,Not Applicable
+874,387181,POL-15585330,Health Shield Plus,7/26/2010,8/10/2010,8/7/2028,18,Active,42013325.43,Annually,Manual Renewal
+875,189487,POL-60669813,SME Business Shield,7/28/2014,8/19/2014,4/27/2025,10,Expired,2437577.56,Half-Yearly,Not Applicable
+876,389792,POL-65676733,Motor Comprehensive Gold,1/4/2020,1/6/2020,7/18/2022,2,Lapsed,13752934.89,Annually,Manual Renewal
+877,727110,POL-78487328,Term Guard 10,3/13/2014,3/20/2014,3/19/2019,5,Lapsed,39845977.67,Half-Yearly,Manual Renewal
+878,156363,POL-35004639,Term Guard 10,9/24/2011,10/3/2011,4/3/2024,12,Cancelled,12182120.49,Annually,Not Applicable
+879,247402,POL-44013604,Home Secure Standard,10/17/2015,10/23/2015,10/16/2040,25,Renewed,34160257.66,Half-Yearly,Auto-Renew
+880,985712,POL-97724333,Family Life Protector,5/20/2014,5/26/2014,9/27/2025,11,Active,11132141.6,Half-Yearly,Not Applicable
+881,424188,POL-67419268,Family Life Protector,3/3/2017,3/14/2017,11/7/2023,6,Lapsed,2093780.95,Annually,Manual Renewal
+882,172102,POL-72007132,Term Guard 10,8/2/2012,8/20/2012,9/14/2026,14,Active,1147576.72,Quarterly,Manual Renewal
+883,719822,POL-98150078,Travel Global Cover,5/15/2013,5/29/2013,5/28/2018,5,Expired,13638734.16,Annually,Not Applicable
+884,479214,POL-80095464,Home Secure Standard,10/1/2010,10/10/2010,10/10/2011,1,Cancelled,23621545.43,Half-Yearly,Manual Renewal
+885,529674,POL-92911209,Kids Future Plan,10/22/2012,10/28/2012,10/28/2013,1,Cancelled,19130184.55,Half-Yearly,Not Applicable
+886,725517,POL-59891954,Family Life Protector,5/30/2014,6/23/2014,10/12/2023,9,Lapsed,24821576.01,Annually,Not Applicable
+887,488493,POL-32449185,Kids Future Plan,9/30/2014,10/20/2014,10/17/2024,10,Lapsed,34701287.29,Monthly,Auto-Renew
+888,683056,POL-35660946,Pension Max,10/10/2015,10/12/2015,10/11/2017,2,Expired,26513577.81,Quarterly,Not Applicable
+889,517051,POL-14682144,Health Shield Plus,8/30/2010,9/25/2010,6/7/2023,12,Expired,26360549.47,Annually,Auto-Renew
+890,660269,POL-74726644,Term Guard 10,11/18/2011,12/7/2011,12/6/2014,3,Expired,31645274.82,Half-Yearly,Manual Renewal
+891,780096,POL-33772819,Home Secure Standard,8/22/2018,8/31/2018,4/5/2025,6,Expired,33234427.11,Annually,Not Applicable
+892,475113,POL-69508129,Kids Future Plan,5/27/2016,6/25/2016,10/8/2023,7,Expired,17690701.13,Half-Yearly,Manual Renewal
+893,280172,POL-96896592,Health Shield Plus,12/3/2012,12/23/2012,3/6/2030,17,Active,17408889.46,Quarterly,Manual Renewal
+894,630002,POL-10292730,Health Shield Plus,7/4/2017,7/28/2017,7/28/2018,1,Lapsed,32998374.77,Quarterly,Manual Renewal
+895,445872,POL-13178318,Family Life Protector,12/17/2012,1/1/2013,12/31/2017,5,Expired,23730202.27,Half-Yearly,Auto-Renew
+896,352849,POL-16682956,Family Life Protector,4/13/2017,4/25/2017,4/21/2032,15,Active,2561882.29,Half-Yearly,Auto-Renew
+897,51970,POL-23855154,SME Business Shield,1/31/2011,2/27/2011,2/26/2016,5,Lapsed,15656610.73,Monthly,Auto-Renew
+898,183865,POL-42323870,Pension Max,7/26/2010,7/30/2010,7/26/2025,15,Renewed,3688476.72,Half-Yearly,Auto-Renew
+899,862631,POL-75468424,Home Secure Standard,4/1/2019,4/18/2019,4/17/2020,1,Lapsed,15097172.01,Quarterly,Not Applicable
+900,958248,POL-96592434,SME Business Shield,11/2/2014,12/1/2014,11/30/2016,2,Cancelled,33153905.46,Annually,Not Applicable
+901,101000,POL-63250281,Home Secure Standard,1/2/2011,1/8/2011,1/7/2014,3,Expired,11424256.9,Quarterly,Not Applicable
+902,601268,POL-28714666,Motor Comprehensive Gold,1/13/2018,2/3/2018,8/30/2024,6,Expired,40555944.76,Half-Yearly,Manual Renewal
+903,270833,POL-12520175,Family Life Protector,5/9/2013,6/6/2013,7/17/2024,11,Cancelled,7308244.08,Quarterly,Auto-Renew
+904,710224,POL-24668250,Pension Max,9/2/2014,9/8/2014,11/24/2024,10,Cancelled,44635970.46,Quarterly,Auto-Renew
+905,235857,POL-80485840,Wealth Builder Endowment,12/6/2013,12/27/2013,12/27/2014,1,Lapsed,13586745.58,Annually,Not Applicable
+906,165342,POL-12957449,Wealth Builder Endowment,5/28/2012,6/1/2012,6/4/2026,14,Active,26938332.7,Annually,Not Applicable
+907,903800,POL-68733728,Pension Max,8/20/2016,9/1/2016,9/1/2019,3,Lapsed,25148711.66,Quarterly,Not Applicable
+908,627117,POL-27382905,Wealth Builder Endowment,3/12/2017,3/27/2017,5/20/2023,6,Cancelled,22019233.51,Annually,Not Applicable
+909,184522,POL-16505031,Term Guard 10,5/10/2019,6/9/2019,6/1/2049,30,Renewed,23245502.46,Quarterly,Not Applicable
+910,719609,POL-27036610,Motor Comprehensive Gold,9/8/2012,9/27/2012,9/24/2027,15,Active,45162023.59,Annually,Manual Renewal
+911,651867,POL-38223461,Term Guard 10,5/25/2013,6/8/2013,3/13/2025,11,Expired,47018421.01,Quarterly,Auto-Renew
+912,557474,POL-44422475,Motor Comprehensive Gold,8/23/2017,9/2/2017,12/12/2023,6,Expired,49759711.08,Annually,Manual Renewal
+913,878547,POL-15639445,Motor Comprehensive Gold,11/8/2019,11/8/2019,10/31/2049,30,Active,46109576.91,Quarterly,Auto-Renew
+914,536679,POL-44509407,Travel Global Cover,9/25/2011,9/27/2011,9/25/2016,5,Lapsed,9480849.13,Quarterly,Auto-Renew
+915,466813,POL-38640065,Travel Global Cover,2/16/2016,3/13/2016,12/18/2027,11,Active,42742166.18,Annually,Auto-Renew
+916,904184,POL-52679657,Travel Global Cover,6/15/2016,7/15/2016,1/1/2025,8,Lapsed,35635124.34,Monthly,Not Applicable
+917,889857,POL-52982252,Term Guard 10,12/9/2017,12/28/2017,12/28/2018,1,Expired,17921276.36,Annually,Auto-Renew
+918,269127,POL-67843466,SME Business Shield,8/17/2014,9/6/2014,10/17/2027,13,Active,16019063.48,Quarterly,Not Applicable
+919,416992,POL-99855357,Term Guard 10,7/29/2014,8/25/2014,1/1/2024,9,Cancelled,45226441.38,Annually,Auto-Renew
+920,842840,POL-26584427,Travel Global Cover,8/15/2018,8/16/2018,8/12/2033,15,Renewed,4576120.45,Monthly,Not Applicable
+921,193094,POL-77016484,Travel Global Cover,5/3/2012,5/5/2012,4/29/2037,25,Active,8221531.73,Annually,Auto-Renew
+922,40887,POL-94660771,Family Life Protector,6/5/2013,7/5/2013,7/5/2015,2,Expired,14445431.76,Quarterly,Manual Renewal
+923,720749,POL-21377899,Home Secure Standard,8/30/2012,9/12/2012,3/31/2028,15,Renewed,44492167.88,Half-Yearly,Auto-Renew
+924,921483,POL-57117523,SME Business Shield,7/10/2014,7/26/2014,7/18/2044,30,Active,11987567.56,Half-Yearly,Not Applicable
+925,772837,POL-14510920,Health Shield Plus,1/10/2020,1/19/2020,1/17/2025,5,Cancelled,21915113.94,Monthly,Auto-Renew
+926,199743,POL-23176132,SME Business Shield,12/12/2010,12/31/2010,12/30/2012,2,Lapsed,38322318.71,Annually,Not Applicable
+927,241500,POL-44991450,Term Guard 10,2/10/2019,2/18/2019,2/17/2022,3,Cancelled,42718642.36,Quarterly,Auto-Renew
+928,148086,POL-22550993,SME Business Shield,10/28/2011,11/21/2011,6/6/2027,15,Renewed,17746717.78,Monthly,Not Applicable
+929,363846,POL-38285500,SME Business Shield,3/8/2016,3/15/2016,7/5/2029,13,Active,9879431.48,Quarterly,Not Applicable
+930,613520,POL-28071057,Pension Max,8/30/2017,8/30/2017,4/9/2025,7,Lapsed,7726352.57,Quarterly,Auto-Renew
+931,249673,POL-33690832,Wealth Builder Endowment,8/26/2010,9/23/2010,5/24/2024,13,Lapsed,49704575.01,Half-Yearly,Manual Renewal
+932,799699,POL-34009378,Kids Future Plan,1/19/2016,2/14/2016,2/9/2036,20,Active,12636922.09,Annually,Auto-Renew
+933,565322,POL-89240694,Health Shield Plus,7/22/2017,7/31/2017,3/14/2025,7,Cancelled,25542615.15,Quarterly,Manual Renewal
+934,517506,POL-82686239,Family Life Protector,4/10/2015,4/25/2015,4/24/2018,3,Expired,35201498.82,Monthly,Auto-Renew
+935,221301,POL-43788394,Kids Future Plan,5/9/2018,5/28/2018,5/27/2020,2,Expired,33233716.58,Annually,Auto-Renew
+936,415839,POL-62544077,Term Guard 10,8/3/2010,8/25/2010,8/22/2020,10,Cancelled,10148369.47,Quarterly,Auto-Renew
+937,173178,POL-74721580,Health Shield Plus,12/31/2018,1/14/2019,6/21/2024,5,Expired,20980229.96,Quarterly,Auto-Renew
+938,712070,POL-18402916,Motor Comprehensive Gold,12/9/2010,12/27/2010,12/26/2015,5,Cancelled,36843767.52,Quarterly,Auto-Renew
+939,349084,POL-37449090,Term Guard 10,5/12/2020,6/9/2020,6/8/2025,5,Cancelled,20380297.13,Quarterly,Not Applicable
+940,463485,POL-12619383,Wealth Builder Endowment,8/7/2014,8/17/2014,8/13/2029,15,Renewed,28623843.76,Annually,Not Applicable
+941,151314,POL-78557092,Home Secure Standard,12/31/2010,1/28/2011,1/27/2016,5,Cancelled,22187817.29,Annually,Not Applicable
+942,195313,POL-28855775,Kids Future Plan,4/14/2019,5/3/2019,5/2/2021,2,Expired,10790870.06,Annually,Manual Renewal
+943,225388,POL-26384043,Term Guard 10,4/14/2014,5/10/2014,5/9/2017,3,Expired,5243294.36,Half-Yearly,Manual Renewal
+944,416798,POL-21842357,Home Secure Standard,12/8/2013,12/9/2013,3/21/2024,10,Lapsed,14433465.35,Annually,Manual Renewal
+945,188767,POL-40195604,Travel Global Cover,8/30/2018,9/16/2018,11/14/2022,4,Expired,1095215.38,Quarterly,Manual Renewal
+946,684558,POL-94784818,Term Guard 10,10/18/2010,10/22/2010,2/22/2024,13,Cancelled,9118598.34,Monthly,Auto-Renew
+947,595841,POL-74233818,Family Life Protector,6/7/2020,7/5/2020,7/5/2023,3,Expired,14375276.99,Quarterly,Not Applicable
+948,188753,POL-68512579,Pension Max,3/18/2017,4/3/2017,4/3/2018,1,Lapsed,21925128.27,Monthly,Auto-Renew
+949,780174,POL-94646364,Health Shield Plus,7/2/2018,7/13/2018,7/5/2048,30,Renewed,46694950.43,Monthly,Not Applicable
+950,756921,POL-13506310,Health Shield Plus,1/18/2019,1/24/2019,1/23/2021,2,Expired,1447098.39,Annually,Not Applicable
+951,120039,POL-23296791,Wealth Builder Endowment,6/5/2011,6/24/2011,3/7/2025,13,Cancelled,24572375.47,Quarterly,Not Applicable
+952,529793,POL-15833523,Kids Future Plan,8/15/2010,8/27/2010,8/23/2025,15,Active,37847801.03,Monthly,Not Applicable
+953,906509,POL-24245744,Home Secure Standard,4/20/2018,5/19/2018,5/13/2043,25,Renewed,47937574.29,Monthly,Auto-Renew
+954,63347,POL-45088839,Family Life Protector,12/22/2012,1/9/2013,1/2/2043,30,Renewed,41157602.7,Half-Yearly,Manual Renewal
+955,365270,POL-85545682,Term Guard 10,10/21/2013,10/25/2013,10/25/2014,1,Lapsed,20220552.2,Half-Yearly,Manual Renewal
+956,532363,POL-60150624,Health Shield Plus,7/7/2016,7/10/2016,7/9/2021,5,Lapsed,12035543.56,Half-Yearly,Not Applicable
+957,63633,POL-66058321,Wealth Builder Endowment,12/15/2010,12/16/2010,12/12/2025,15,Renewed,46975066.33,Quarterly,Not Applicable
+958,293566,POL-72988355,Pension Max,2/5/2013,2/17/2013,2/17/2016,3,Lapsed,49606035.86,Monthly,Not Applicable
+959,125370,POL-26819833,SME Business Shield,4/16/2018,4/20/2018,4/20/2019,1,Cancelled,33502959.26,Monthly,Auto-Renew
+960,700042,POL-27167321,Term Guard 10,8/22/2017,9/7/2017,9/3/2032,15,Active,32938537.95,Monthly,Not Applicable
+961,954122,POL-82898550,SME Business Shield,9/9/2013,10/7/2013,10/2/2033,20,Renewed,49158364.76,Quarterly,Not Applicable
+962,32800,POL-77854112,SME Business Shield,9/18/2011,10/15/2011,10/14/2012,1,Expired,22035999.41,Annually,Manual Renewal
+963,643633,POL-61451468,Travel Global Cover,5/15/2019,5/28/2019,4/4/2030,10,Active,15511605.32,Half-Yearly,Manual Renewal
+964,844726,POL-99526409,Term Guard 10,7/9/2014,7/12/2014,7/9/2024,10,Expired,23179973.19,Half-Yearly,Manual Renewal
+965,760897,POL-92460372,Health Shield Plus,9/23/2014,10/5/2014,10/5/2015,1,Expired,4254760.6,Half-Yearly,Not Applicable
+966,979228,POL-18543526,Motor Comprehensive Gold,4/27/2013,5/4/2013,5/4/2015,2,Cancelled,24868130.96,Quarterly,Manual Renewal
+967,939937,POL-62494057,Health Shield Plus,8/28/2010,9/15/2010,9/14/2015,5,Expired,36540006.09,Annually,Auto-Renew
+968,887385,POL-34974027,Wealth Builder Endowment,11/14/2016,11/27/2016,11/27/2019,3,Lapsed,17418014.95,Half-Yearly,Auto-Renew
+969,767963,POL-46425802,SME Business Shield,12/18/2017,12/24/2017,12/17/2047,30,Active,3181476.23,Quarterly,Manual Renewal
+970,944002,POL-60974973,SME Business Shield,9/25/2016,10/21/2016,10/15/2041,25,Renewed,4026730.4,Monthly,Not Applicable
+971,990913,POL-12814418,Family Life Protector,3/9/2012,3/30/2012,3/24/2037,25,Renewed,30101407,Quarterly,Manual Renewal
+972,624979,POL-33819477,Pension Max,8/17/2012,8/18/2012,3/30/2029,16,Renewed,32127978.8,Monthly,Auto-Renew
+973,235696,POL-29462434,Term Guard 10,12/10/2019,12/21/2019,12/20/2022,3,Cancelled,37638368.36,Monthly,Manual Renewal
+974,716751,POL-91623082,Family Life Protector,5/14/2017,6/11/2017,4/30/2026,8,Renewed,45602924.95,Annually,Not Applicable
+975,801658,POL-52898000,SME Business Shield,2/12/2019,3/13/2019,3/12/2021,2,Cancelled,22883611.34,Quarterly,Not Applicable
+976,850272,POL-77326449,Motor Comprehensive Gold,11/22/2014,11/25/2014,11/16/2022,7,Expired,10491039.77,Monthly,Not Applicable
+977,386019,POL-88797853,Travel Global Cover,11/28/2019,12/12/2019,8/8/2023,3,Expired,4397658.69,Quarterly,Auto-Renew
+978,886851,POL-86651383,Motor Comprehensive Gold,7/2/2014,7/28/2014,11/24/2027,13,Active,16071564.58,Quarterly,Auto-Renew
+979,549149,POL-13366483,Kids Future Plan,2/3/2017,2/7/2017,2/7/2018,1,Cancelled,39273905.99,Quarterly,Not Applicable
+980,22818,POL-63762827,Term Guard 10,6/20/2019,7/7/2019,6/29/2049,30,Renewed,5792834.46,Monthly,Auto-Renew
+981,123486,POL-76468901,Kids Future Plan,4/11/2016,4/14/2016,4/14/2019,3,Lapsed,1496032.52,Annually,Auto-Renew
+982,877104,POL-84676814,SME Business Shield,3/16/2011,4/7/2011,12/28/2024,13,Lapsed,32779672.74,Quarterly,Auto-Renew
+983,231375,POL-45419580,SME Business Shield,12/2/2018,12/29/2018,7/29/2024,5,Cancelled,27521915.99,Quarterly,Manual Renewal
+984,843996,POL-62719197,Family Life Protector,6/6/2014,6/8/2014,1/23/2025,10,Cancelled,24850512.11,Monthly,Auto-Renew
+985,623848,POL-47436791,Pension Max,12/12/2017,1/3/2018,1/3/2020,2,Lapsed,11804481.16,Quarterly,Not Applicable
+986,130092,POL-16993680,Wealth Builder Endowment,2/17/2014,2/21/2014,4/18/2023,9,Expired,32401278.81,Annually,Auto-Renew
+987,581655,POL-19390123,Pension Max,8/19/2017,8/30/2017,8/10/2022,4,Lapsed,24321691.32,Half-Yearly,Not Applicable
+988,745807,POL-96872620,Term Guard 10,1/15/2015,2/8/2015,2/8/2016,1,Cancelled,26728686.9,Half-Yearly,Not Applicable
+989,21307,POL-33026662,Term Guard 10,8/9/2014,8/24/2014,9/8/2025,11,Active,31399909.81,Quarterly,Not Applicable
+990,394155,POL-29999049,SME Business Shield,9/26/2017,10/13/2017,10/11/2027,10,Active,44269382.12,Annually,Auto-Renew
+991,122644,POL-53042059,Kids Future Plan,6/28/2013,7/22/2013,9/11/2023,10,Lapsed,41619930.28,Annually,Auto-Renew
+992,368386,POL-37190446,Term Guard 10,10/26/2012,11/17/2012,8/22/2028,15,Renewed,26865441.29,Half-Yearly,Auto-Renew
+993,48271,POL-33457899,Motor Comprehensive Gold,6/20/2019,7/15/2019,5/12/2025,5,Cancelled,42707928.04,Annually,Manual Renewal
+994,57302,POL-92971693,Travel Global Cover,10/1/2014,10/1/2014,9/28/2024,10,Expired,45013700.51,Annually,Manual Renewal
+995,874102,POL-45266584,Wealth Builder Endowment,2/13/2020,2/23/2020,4/12/2030,10,Active,30061525.62,Monthly,Auto-Renew
+996,303311,POL-50437117,Wealth Builder Endowment,9/10/2014,9/20/2014,2/3/2024,9,Cancelled,25485341.04,Half-Yearly,Not Applicable
+997,754652,POL-37887341,Family Life Protector,4/16/2020,5/14/2020,5/6/2023,2,Expired,44387010.88,Quarterly,Manual Renewal
+998,172963,POL-35674808,Motor Comprehensive Gold,11/14/2019,11/19/2019,11/15/2034,15,Active,7751746.57,Monthly,Not Applicable
+999,545208,POL-47683523,Wealth Builder Endowment,2/3/2015,2/12/2015,2/11/2018,3,Lapsed,20949810.02,Quarterly,Not Applicable
+1000,545208,POL-15514277,Kids Future Plan,1/6/2012,1/17/2012,5/17/2025,13,,25893216.16,Quarterly,Auto-Renew

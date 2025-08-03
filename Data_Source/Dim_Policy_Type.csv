@@ -1,0 +1,19 @@
+PolicyType_SK,PolicyType_ID,Type_Name,Category,Sub_Category,Description
+1,1001,Term Life Insurance,Life,Term Life,
+2,1002,Whole Life Insurance,Life,Whole Life,"Provides lifetime coverage with a savings component, building cash value over time."
+3,1003,Endowment Insurance,Life,Endowment,
+4,1004,Unit-Linked Insurance Plan (ULIP),Life,ULIP,Combines life insurance cover with investment opportunities.
+5,1005,Critical Illness Cover,Life,Critical Illness,Pays a lump sum if the insured is diagnosed with a specified critical illness.
+6,1006,Inpatient Health Insurance,Life,Health - Inpatient,Covers medical expenses incurred during hospitalization.
+7,1007,Outpatient Health Insurance,Life,Health - Outpatient,"Covers medical expenses for doctor visits, tests, and medication without hospitalization."
+8,1008,Maternity Health Insurance,Life,Health - Maternity,
+9,1009,Family Floater Health Insurance,Life,Health - Family Floater,"Covers entire family under a single sum insured, which can be utilized by any family member."
+10,1010,Senior Citizen Health Insurance,Life,Health - Senior Citizen,"Specialized health insurance for individuals above a certain age, usually 60."
+11,1011,Motor Comprehensive Insurance,General,Motor Comprehensive,"Covers damages to your vehicle, third-party liability, and theft."
+12,1012,Motor Third Party Insurance,General,Motor Third Party,
+13,1013,Fire Insurance,General,Fire Insurance,
+14,1014,Home Insurance,General,Home Insurance,"Covers your home structure and contents against various risks like fire, theft, and natural disasters."
+15,1015,Travel Insurance,General,Travel Insurance,"Provides coverage for unexpected events during travel, such as medical emergencies, trip cancellations, or lost luggage."
+16,1016,Personal Accident Insurance,General,Personal Accident,"Provides financial compensation in case of accidental death, disability, or injury."
+17,1017,Marine Cargo Insurance,General,Marine Cargo,"Covers goods, freight, and other interests against loss or damage during transit by sea, air, or land."
+18,1017,Liability Insurance,General,Liability,

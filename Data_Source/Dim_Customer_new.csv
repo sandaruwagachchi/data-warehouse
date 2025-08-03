@@ -1,0 +1,60 @@
+Customer_SK,Customer_ID,First_Name,Last_Name,Full_Name,Date_Of_Birth,Age,Age_Group,Gender,Address,City,District,Province,Contact_Number,Email,Customer_Segment,Occupation,Marital_Status,Health_Condition_Details,Has_Pre_Existing_Condition,Height_CM,Weight_KG,Has_Valid_Driving_License,License_Issue_Date,Expire
+1,717209,Dhammika,Silva,Dhammika Silva,5/25/1971,54,45-54,M,Main St,Colombo,Galle,North Western,713728375,dhammika.silva4@example.com,Family,Software Developer,Divorced,Mild Asthma,Y,181,69,N,,
+2,479304,Aruna,Silva,Aruna Silva,11/11/1982,42,35-44,M,Flower Rd,Anuradhapura,Batticaloa,Southern,747331596,aruna.silva85@example.com,SME,Retired,Married,None,Y,189,89,Y,12/1/2024,2/17/2034
+3,293090,Kamal,Silva,Kamal Silva,7/12/1947,77,65+,M,Temple Rd,Anuradhapura,Gampaha,Central,739183138,kamal.silva56@example.com,High Net Worth,Businessman,Married,None,N,153,65,N,,
+4,726107,Kumari,Fonseka,Kumari Fonseka,4/1/1990,35,35-44,F,Lake Ave,Polonnaruwa,Kandy,Eastern,763445238,kumari.fonseka85@example.com,Individual,Doctor,Married,Mild Asthma,Y,155,95,N,,
+5,113850,Sunil,Perera,Sunil Perera,4/9/1950,75,65+,M,Station Rd,Galle,Polonnaruwa,North Central,748972831,sunil.perera79@example.com,Family,Farmer,Single,None,N,175,83,N,,
+6,223907,Aruna,Fernando,Aruna Fernando,2/19/1963,62,55-64,M,Station Rd,Anuradhapura,Batticaloa,Eastern,782269191,aruna.fernando51@example.com,Individual,,Divorced,None,N,154,62,Y,2/25/1990,1/16/2027
+7,447814,Amara,Kumara,Amara Kumara,2/6/1986,39,35-44,F,School Ln,Ratnapura,Polonnaruwa,Uva,754871065,amara.kumara22@example.com,SME,Student,Single,None,N,154,66,N,,
+8,688621,Sepalika,Silva,Sepalika Silva,9/16/1991,33,25-34,F,Main St,Jaffna,Trincomalee,Western,795642025,sepalika.silva56@example.com,SME,Farmer,Widowed,Hypertension,Y,176,80,Y,1/27/2019,4/3/2026
+9,225074,Sunil,Bandara,Sunil Bandara,5/9/1979,46,45-54,M,School Ln,Negombo,Batticaloa,Sabaragamuwa,734902419,sunil.bandara17@example.com,SME,Retired,Divorced,None,N,169,76,Y,12/18/2001,3/19/2029
+10,111886,Eranga,Fernando,Eranga Fernando,4/18/1966,59,55-64,M,School Ln,Batticaloa,Anuradhapura,Northern,739013087,eranga.fernando25@example.com,SME,Software Developer,Widowed,None,N,186,96,Y,2/3/2019,9/20/2027
+11,479304,Aruna,Jayasinghe,Aruna Jayasinghe,8/4/1956,68,65+,M,Temple Rd,Ratnapura,Galle,Sabaragamuwa,743669137,aruna.jayasinghe48@example.com,Corporate,Engineer,Single,Allergies,Y,174,86,Y,7/3/1991,11/20/2025
+12,676580,Amara,Fernando,Amara Fernando,6/13/1980,45,45-54,F,Lake Ave,Kandy,Polonnaruwa,Eastern,741509056,amara.fernando14@example.com,Corporate,Software Developer,Divorced,None,N,176,81,N,,
+13,791865,Eranga,Kumara,Eranga Kumara,2/16/1966,59,55-64,M,Station Rd,Batticaloa,Batticaloa,Southern,724518066,eranga.kumara30@example.com,Corporate,Accountant,Widowed,None,N,178,54,Y,12/19/2002,1/6/2029
+14,115137,Lakshmi,Gunawardena,Lakshmi Gunawardena,5/15/2001,24,18-24,F,Temple Rd,Anuradhapura,Trincomalee,Northern,773517309,lakshmi.gunawardena46@example.com,Individual,Retired,Single,Controlled Diabetes,Y,179,86,Y,6/17/2022,12/16/2030
+15,998980,Dhammika,Fonseka,Dhammika Fonseka,10/10/1947,77,65+,M,Station Rd,Anuradhapura,Trincomalee,Southern,775335373,dhammika.fonseka37@example.com,Corporate,Accountant,Widowed,Controlled Diabetes,Y,189,50,N,,
+16,931262,Aruna,Fonseka,Aruna Fonseka,9/15/1984,40,35-44,M,Station Rd,Galle,Anuradhapura,Sabaragamuwa,796743945,aruna.fonseka80@example.com,SME,Software Developer,Single,None,N,186,59,Y,11/5/2017,4/28/2027
+17,640816,Jagath,Gunawardena,Jagath Gunawardena,10/11/1971,53,45-54,M,Flower Rd,Ratnapura,Batticaloa,Northern,758573832,jagath.gunawardena12@example.com,SME,Doctor,Single,None,N,165,68,N,,
+18,427363,Sepalika,Samarasinghe,Sepalika Samarasinghe,9/7/1993,31,25-34,F,School Ln,Galle,Anuradhapura,Western,769166675,sepalika.samarasinghe7@example.com,Family,Farmer,Widowed,Heart Condition,Y,157,64,N,,
+19,895818,Aruna,Silva,Aruna Silva,3/3/2006,19,18-24,M,Station Rd,Kandy,Anuradhapura,Northern,725216421,aruna.silva81@example.com,Family,,Single,None,N,185,95,Y,6/1/2024,1/25/2034
+20,850463,Geetha,Jayasinghe,Geetha Jayasinghe,9/2/1959,65,65+,F,School Ln,Colombo,Polonnaruwa,Eastern,787579534,geetha.jayasinghe7@example.com,High Net Worth,Teacher,Divorced,None,N,150,52,N,,
+21,939426,Gamini,Samarasinghe,Gamini Samarasinghe,11/11/1983,41,35-44,M,Temple Rd,Colombo,Kandy,Eastern,757499564,gamini.samarasinghe17@example.com,SME,Doctor,Married,None,N,159,52,Y,2/18/2013,4/2/2029
+22,158871,Jagath,Silva,Jagath Silva,12/20/1951,73,65+,M,Flower Rd,Jaffna,Galle,Southern,712552001,jagath.silva12@example.com,Individual,Accountant,Divorced,None,N,176,95,Y,4/13/1970,12/27/2026
+23,343686,Renuka,Kumara,Renuka Kumara,6/14/1990,35,35-44,F,Lake Ave,Polonnaruwa,Colombo,Southern,716870103,renuka.kumara9@example.com,Corporate,Doctor,Widowed,None,Y,186,74,Y,11/1/2016,1/9/2029
+24,581547,Kumari,Perera,Kumari Perera,7/28/1956,68,65+,,Flower Rd,Kandy,Jaffna,Uva,774730165,kumari.perera75@example.com,SME,Teacher,Single,Previous Fracture,Y,183,78,Y,4/23/2015,3/24/2029
+25,736413,Lakshmi,Silva,Lakshmi Silva,12/8/1953,71,65+,F,Flower Rd,Ratnapura,Colombo,North Western,786344559,lakshmi.silva90@example.com,SME,Retired,Single,None,Y,165,97,N,,
+26,103865,Dilani,Rathnayake,Dilani Rathnayake,3/3/1948,77,65+,,Temple Rd,Anuradhapura,Galle,North Western,711945919,dilani.rathnayake90@example.com,Individual,,Single,Previous Fracture,Y,158,61,Y,4/16/1987,11/27/2029
+27,895989,Geetha,Fernando,Geetha Fernando,8/17/1992,32,25-34,F,Main St,Colombo,Trincomalee,North Central,785555449,geetha.fernando98@example.com,Individual,,Single,Mild Asthma,Y,160,80,Y,9/26/2019,10/28/2029
+28,967275,Dhammika,Fonseka,Dhammika Fonseka,9/22/1957,67,65+,M,Flower Rd,Galle,Batticaloa,North Central,755201262,dhammika.fonseka34@example.com,Corporate,Software Developer,Divorced,Allergies,Y,169,75,Y,2/16/1979,10/29/2026
+29,669638,Sunil,Rathnayake,Sunil Rathnayake,8/9/1985,39,35-44,M,Main St,Kandy,Kandy,North Western,758766783,sunil.rathnayake36@example.com,SME,Software Developer,Divorced,Controlled Diabetes,Y,164,78,N,,
+30,338711,Geetha,Perera,Geetha Perera,7/17/1975,49,45-54,F,Main St,Colombo,Trincomalee,Northern,733997513,geetha.perera63@example.com,Individual,Doctor,Divorced,None,N,170,74,Y,10/15/2012,5/20/2029
+31,203699,Dilani,Kumara,Dilani Kumara,12/12/1984,40,35-44,F,Station Rd,Batticaloa,Colombo,Northern,794345409,dilani.kumara14@example.com,SME,Accountant,Divorced,Migraines,Y,163,53,Y,3/4/2010,6/11/2030
+32,238147,Sujatha,Gunawardena,Sujatha Gunawardena,2/14/1975,50,45-54,F,Flower Rd,Negombo,Galle,North Western,714295572,sujatha.gunawardena30@example.com,High Net Worth,Government Servant,Widowed,Mild Asthma,Y,178,95,Y,9/10/2007,2/4/2027
+33,284571,Lakshmi,Kumara,Lakshmi Kumara,8/26/1956,68,65+,F,Flower Rd,Negombo,Kandy,Western,776171798,lakshmi.kumara94@example.com,Family,Retired,Divorced,None,N,173,89,N,,
+34,669638,Sunil,Samarasinghe,Sunil Samarasinghe,1/1/1991,34,25-34,,Main St,Anuradhapura,Jaffna,Western,767727392,sunil.samarasinghe44@example.com,SME,Retired,Married,Migraines,Y,155,91,N,,
+35,978143,Dhammika,Jayasinghe,Dhammika Jayasinghe,12/2/1983,41,35-44,M,Main St,Polonnaruwa,Colombo,Southern,778395252,dhammika.jayasinghe6@example.com,Corporate,Retired,Married,Hypertension,Y,160,98,N,,
+36,855667,Dilani,Samarasinghe,Dilani Samarasinghe,9/15/1947,77,65+,F,Lake Ave,Trincomalee,Anuradhapura,Southern,749350772,dilani.samarasinghe92@example.com,Family,Farmer,Single,Previous Fracture,Y,156,67,Y,11/8/2001,12/21/2026
+37,882382,Dhammika,Jayasinghe,Dhammika Jayasinghe,4/9/1963,62,55-64,M,Temple Rd,Galle,Polonnaruwa,Western,726853751,dhammika.jayasinghe8@example.com,Corporate,Student,Divorced,Controlled Diabetes,Y,181,78,N,,
+38,118042,Renuka,Kumara,Renuka Kumara,6/11/1955,70,65+,F,Temple Rd,Polonnaruwa,Galle,Southern,781449154,renuka.kumara33@example.com,Family,Engineer,Single,Previous Fracture,Y,163,52,N,,
+39,387383,Dilani,Samarasinghe,Dilani Samarasinghe,1/18/1957,68,65+,,Temple Rd,Batticaloa,Galle,North Western,798509641,dilani.samarasinghe71@example.com,High Net Worth,,Widowed,Migraines,Y,165,97,Y,6/21/1996,8/19/2027
+40,231286,Sepalika,Rathnayake,Sepalika Rathnayake,12/14/1964,60,55-64,,Main St,Colombo,Colombo,North Western,724150178,sepalika.rathnayake54@example.com,SME,Student,Widowed,None,N,177,77,Y,9/23/2019,11/19/2026
+41,654242,Nilmini,Fonseka,Nilmini Fonseka,9/11/1969,55,55-64,F,Temple Rd,Kandy,Colombo,North Western,712919003,nilmini.fonseka73@example.com,Individual,Accountant,Widowed,None,N,186,68,Y,10/1/1991,2/24/2029
+42,942332,Gamini,Gunawardena,Gamini Gunawardena,11/14/1963,61,55-64,M,Lake Ave,Batticaloa,Galle,Uva,744166471,gamini.gunawardena67@example.com,SME,Software Developer,Single,None,Y,182,75,N,,
+43,409850,Sunil,Gunawardena,Sunil Gunawardena,8/27/1975,49,45-54,M,School Ln,Ratnapura,Colombo,Central,764372417,sunil.gunawardena74@example.com,Corporate,Government Servant,Single,Asthma,Y,173,61,Y,7/18/1998,12/17/2026
+44,522458,Nimal,Perera,Nimal Perera,4/12/1956,69,65+,M,Lake Ave,Anuradhapura,Colombo,Uva,725340440,nimal.perera69@example.com,Individual,Government Servant,Married,None,N,153,71,Y,4/4/1984,6/1/2030
+45,575660,Gamini,Fonseka,Gamini Fonseka,6/19/1965,60,55-64,M,Flower Rd,Jaffna,Kandy,Sabaragamuwa,764976473,gamini.fonseka86@example.com,High Net Worth,Businessman,Widowed,None,N,185,73,N,,
+46,470869,Dhammika,Perera,Dhammika Perera,5/21/1994,31,25-34,M,Lake Ave,Batticaloa,Trincomalee,Eastern,718818433,dhammika.perera88@example.com,SME,Student,Divorced,Migraines,Y,160,94,Y,6/23/2012,1/24/2029
+47,388814,Jagath,Samarasinghe,Jagath Samarasinghe,11/12/1998,26,25-34,M,Flower Rd,Galle,Polonnaruwa,Northern,753617098,jagath.samarasinghe62@example.com,Family,Engineer,Widowed,None,N,168,68,N,,
+48,650448,Lakshmi,Perera,Lakshmi Perera,9/5/1986,38,35-44,F,Station Rd,Galle,Anuradhapura,Sabaragamuwa,739477435,lakshmi.perera34@example.com,Individual,Student,Married,Allergies,Y,152,96,N,,
+49,934744,Dhammika,Bandara,Dhammika Bandara,1/7/2002,23,18-24,M,School Ln,Jaffna,Colombo,Uva,778676657,dhammika.bandara97@example.com,High Net Worth,Student,Widowed,Asthma,Y,170,61,N,,
+50,757602,Geetha,Bandara,Geetha Bandara,4/7/1959,66,65+,F,Main St,Batticaloa,Trincomalee,Southern,786551640,geetha.bandara95@example.com,SME,Retired,Divorced,None,N,163,95,N,,
+51,629254,Renuka,Samarasinghe,Renuka Samarasinghe,10/10/1982,42,35-44,F,Flower Rd,Kandy,Gampaha,Eastern,745908905,renuka.samarasinghe59@example.com,SME,Retired,Married,Arthritis,Y,169,62,Y,1/7/2022,4/28/2028
+52,587123,Dhammika,Rathnayake,Dhammika Rathnayake,4/14/1960,65,65+,M,Main St,Ratnapura,Gampaha,Sabaragamuwa,715954176,dhammika.rathnayake90@example.com,Individual,Farmer,Single,None,N,175,96,N,,
+53,977362,Piyal,Rathnayake,Piyal Rathnayake,7/22/1979,45,45-54,M,Temple Rd,Kandy,Polonnaruwa,Uva,738836703,piyal.rathnayake91@example.com,SME,Engineer,Married,None,N,183,83,N,,
+54,599642,Nilmini,Fonseka,Nilmini Fonseka,8/5/1961,63,55-64,F,Temple Rd,Jaffna,Jaffna,Central,744001874,nilmini.fonseka82@example.com,Family,Farmer,Single,Mild Asthma,Y,163,95,N,,
+55,261174,Gamini,Fonseka,Gamini Fonseka,10/16/2001,23,18-24,M,Station Rd,Batticaloa,Jaffna,Northern,756698976,gamini.fonseka7@example.com,High Net Worth,Farmer,Widowed,None,N,174,55,N,,
+56,100436,Sepalika,Silva,Sepalika Silva,12/1/2003,21,18-24,F,Flower Rd,Batticaloa,Polonnaruwa,Northern,718705653,sepalika.silva91@example.com,Corporate,Student,Divorced,Allergies,Y,172,60,N,,
+57,252839,Renuka,Fonseka,Renuka Fonseka,8/2/2007,17,Under 18,F,Main St,Ratnapura,Polonnaruwa,Eastern,756860448,renuka.fonseka29@example.com,Individual,Businessman,Single,Heart Condition,Y,151,53,N,,
+58,262325,Lakshmi,Silva,Lakshmi Silva,12/27/1974,50,45-54,F,Lake Ave,Negombo,Jaffna,Uva,733881671,lakshmi.silva85@example.com,Corporate,Engineer,Widowed,None,N,167,89,Y,7/16/2017,3/24/2030
+59,414126,Dilani,Perera,Dilani Perera,4/15/1984,41,35-44,F,Temple Rd,Ratnapura,Jaffna,Uva,742135421,dilani.perera99@example.com,Family,Government Servant,Single,None,N,176,82,Y,6/20/2005,11/11/2029
